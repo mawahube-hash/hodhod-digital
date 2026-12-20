@@ -1,0 +1,1691 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هدهد ديجيتال — منتجات رقمية بوصول فوري</title>
+<meta name="description" content="متجر هدهد ديجيتال: أدوات رقمية وكتب واشتراكات بوصول فوري بعد الدفع الآمن على Whop — BillCreep و MealCraft و Amazing World of Science و ai.hodhod.academy، مع برنامج شركاء هدهد بعمولة 50%.">
+<meta property="og:title" content="هدهد ديجيتال — منتجات رقمية بوصول فوري">
+<meta property="og:description" content="أدوات رقمية وكتب واشتراكات تصلك أونلاين مباشرة بعد الدفع، وبرنامج شركاء هدهد بعمولة 50%.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="Hodhod Digital">
+<meta name="theme-color" content="#008060">
+<meta name="color-scheme" content="light">
+<link rel="icon" id="favicon" type="image/png" href="https://pub-d2160980489f44aebaef77ba2a6b24f9.r2.dev/photo/logo/logo2.png">
+<link rel="apple-touch-icon" href="https://pub-d2160980489f44aebaef77ba2a6b24f9.r2.dev/photo/logo/logo2.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- بيانات منظمة ثابتة: المنظمة + الموقع (منتجات الـ ItemList تُبنى ديناميكياً من جدول المنتجات) -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://hodhod.academy/#org",
+      "name":"Hodhod Digital",
+      "alternateName":"هدهد ديجيتال",
+      "url":"https://hodhod.academy/",
+      "logo":"https://pub-d2160980489f44aebaef77ba2a6b24f9.r2.dev/photo/logo/logo2.png",
+      "email":"info@hodhod.academy",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "email":"info@hodhod.academy",
+        "contactType":"sales",
+        "availableLanguage":["ar","en"]
+      },
+      "sameAs":[
+        "https://whop.com/hodhod",
+        "https://t.me/HodhodAcademy",
+        "https://ai.hodhod.academy/"
+      ]
+    },
+    {
+      "@type":"WebSite",
+      "name":"Hodhod Digital",
+      "alternateName":"هدهد ديجيتال",
+      "inLanguage":"ar",
+      "publisher":{"@id":"https://hodhod.academy/#org"}
+    }
+  ]
+}
+</script>
+
+<style>
+/* ============ 1) Design tokens — light Shopify-inspired theme, green identity ============ */
+:root{
+  --pri:#008060;            /* الهوية الخضراء */
+  --pri-h:#006e52;
+  --pri-soft:#e8f3ef;
+  --pri-line:#c3e0d5;
+  --pri-ink:#04513d;
+  --ink:#1a1a1a;
+  --ink-2:#3d3d3d;
+  --mut:#616161;
+  --bg:#ffffff;
+  --soft:#f6f6f7;
+  --bd:#e1e1e1;
+  --bd-2:#c9c9c9;
+  --star:#f5a623;
+  --wish:#e11d48;
+  --hero-1:#00382b; --hero-2:#00694f;
+  --foot:#12211c;
+  --r:14px;
+  --sh-1:0 1px 2px rgba(26,26,26,.05),0 1px 3px rgba(26,26,26,.04);
+  --sh-2:0 14px 30px rgba(26,26,26,.10);
+  --sh-3:0 26px 64px rgba(18,33,28,.22);
+  --ar:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif;
+  --en:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--ink-2);
+  font-family:var(--ar);
+  font-size:16px;line-height:1.8;overflow-x:hidden;
+}
+html[dir=ltr] body{font-family:var(--en);line-height:1.65}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;font-size:inherit}
+img,svg{display:block}
+::selection{background:rgba(0,128,96,.22);color:var(--ink)}
+:focus-visible{outline:2px solid var(--pri);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+h1,h2,h3,h4{color:var(--ink);font-weight:800;line-height:1.45}
+html[dir=ltr] h1,html[dir=ltr] h2,html[dir=ltr] h3,html[dir=ltr] h4{letter-spacing:-.025em;line-height:1.2}
+.ltr{direction:ltr;unicode-bidi:isolate}   /* الأرقام والأسعار والبريد تبقى LTR داخل النص العربي */
+.en-font{font-family:var(--en)}
+
+/* ============ 2) Announcement bar + header ============ */
+.abar{background:var(--pri);color:#e9f7f1;font-size:.85rem;font-weight:600;text-align:center;padding:.5rem 1rem}
+.abar .sep{opacity:.45;margin:0 .55rem}
+header{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--bd);transition:box-shadow .2s}
+header.stuck{box-shadow:0 6px 20px rgba(26,26,26,.07)}
+.nav{display:flex;align-items:center;gap:1.1rem;padding:.7rem 0;position:relative}
+.brand{display:flex;align-items:center;gap:.6rem;font-size:1.06rem;font-weight:800;color:var(--ink);flex:none;font-family:var(--en)}
+.logo{width:36px;height:36px;border-radius:10px;background:var(--pri);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.05rem;flex:none}
+img.logo{background:transparent;object-fit:contain;display:block}
+.brand b{color:var(--pri);font-weight:800}
+.menu{display:flex;gap:1.35rem;align-items:center}
+.menu a{font-size:.94rem;font-weight:600;color:var(--ink-2);transition:color .18s}
+html[dir=ltr] .menu a{font-size:.9rem}
+.menu a:hover{color:var(--pri)}
+.acts{margin-inline-start:auto;display:flex;align-items:center;gap:.5rem}
+.nav-toggle{display:none;width:40px;height:38px;border:1px solid var(--bd);background:#fff;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.nav-toggle span{width:16px;height:2px;background:var(--ink);border-radius:2px}
+
+.lang-btn{display:inline-flex;align-items:center;justify-content:center;padding:.5rem .8rem;border-radius:10px;border:1px solid var(--bd);background:#fff;color:var(--ink);font-family:var(--en);font-size:.87rem;font-weight:700;line-height:1.2;cursor:pointer;transition:border-color .18s,color .18s,background .18s}
+.lang-btn:hover{border-color:var(--pri);color:var(--pri);background:#fbfdfc}
+
+.saved-btn{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem .78rem;border-radius:10px;border:1px solid var(--bd);background:#fff;color:var(--ink-2);font-size:.87rem;font-weight:600;cursor:pointer;transition:border-color .18s,color .18s,background .18s}
+.saved-btn:hover{border-color:var(--pri);color:var(--pri);background:#fbfdfc}
+.saved-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+.saved-btn .count{min-width:20px;height:20px;padding:0 .3rem;border-radius:99px;background:var(--soft);border:1px solid var(--bd);color:var(--mut);font-size:.72rem;font-weight:700;display:grid;place-items:center}
+.saved-btn.has{color:var(--wish);border-color:#f6c9d4}
+.saved-btn.has svg{fill:var(--wish);stroke:var(--wish)}
+.saved-btn.has .count{background:var(--wish);border-color:var(--wish);color:#fff}
+
+/* ============ 3) Buttons ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.72rem 1.2rem;border-radius:10px;border:1px solid transparent;font-size:.95rem;font-weight:700;cursor:pointer;transition:background .18s,border-color .18s,color .18s,transform .18s,box-shadow .18s;white-space:nowrap}
+html[dir=ltr] .btn{font-size:.92rem;letter-spacing:-.01em}
+.btn:hover{transform:translateY(-1px)}
+.btn-pri{background:var(--pri);color:#fff;box-shadow:0 1px 2px rgba(0,128,96,.35)}
+.btn-pri:hover{background:var(--pri-h);box-shadow:0 8px 18px rgba(0,128,96,.28)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--bd-2)}
+.btn-ghost:hover{border-color:var(--ink);background:#fbfbfb}
+.btn-light{background:#fff;color:#04402f}
+.btn-light:hover{background:#eef5f2}
+.btn-line{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-line:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;flex:none}
+.sm{padding:.58rem 1rem;font-size:.88rem;border-radius:9px}
+.xs{padding:.4rem .7rem;font-size:.8rem;border-radius:8px}
+.big{width:100%;padding:.95rem 1.4rem;font-size:1.02rem;border-radius:12px}
+
+/* ============ 4) Hero ============ */
+.hero{position:relative;overflow:hidden;color:#e9f7f1;padding:4.4rem 0 3.8rem;background:linear-gradient(155deg,var(--hero-1) 0%,#00543f 48%,var(--hero-2) 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:
+  radial-gradient(620px 320px at 88% 6%,rgba(94,234,180,.20),transparent 62%),
+  radial-gradient(520px 320px at 6% 96%,rgba(0,128,96,.42),transparent 62%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-in{display:grid;grid-template-columns:1.12fr .88fr;gap:3rem;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:.5rem;padding:.38rem .9rem;border-radius:99px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);color:#d8f2e7;font-size:.83rem;font-weight:600;margin-bottom:1.2rem}
+.dot{width:7px;height:7px;border-radius:50%;background:#5eeab4;box-shadow:0 0 10px #5eeab4;flex:none}
+h1{font-size:clamp(2rem,4.3vw,3.1rem);line-height:1.35;color:#fff;margin-bottom:1rem}
+html[dir=ltr] h1{line-height:1.08;letter-spacing:-.035em}
+.gt{color:#6ee7b7}
+.lead{color:rgba(233,247,241,.84);font-size:1.08rem;max-width:36rem;margin-bottom:1.8rem;line-height:1.95}
+.cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.9rem}
+.hstats{display:flex;gap:2.2rem;flex-wrap:wrap;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.18)}
+.hstats b{display:block;color:#fff;font-size:1.3rem;font-weight:800;font-family:var(--en)}
+.hstats span{color:rgba(233,247,241,.72);font-size:.85rem}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:1.1rem;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hc-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.2rem .35rem .85rem}
+.hc-head strong{color:#fff;font-size:.98rem;font-weight:700}
+.hc-head a{color:#6ee7b7;font-size:.85rem;font-weight:700}
+.hc-head a:hover{color:#a7f3d0;text-decoration:underline}
+.hrow{display:flex;align-items:center;gap:.75rem;padding:.62rem .7rem;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid transparent;cursor:pointer;transition:background .18s,border-color .18s}
+.hrow+.hrow{margin-top:.45rem}
+.hrow:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22)}
+.hrow .hn{display:block;color:#fff;font-size:.92rem;font-weight:600;line-height:1.45}
+.hrow .hs{display:block;color:rgba(233,247,241,.7);font-size:.79rem}
+.hrow .hp{margin-inline-start:auto;color:#fff;font-size:.95rem;font-weight:800;flex:none;font-family:var(--en);white-space:nowrap}
+.hrow .hp .per{font-family:var(--ar);font-size:.76rem;font-weight:600;opacity:.8;margin-inline-start:.2rem}
+html[dir=ltr] .hrow .hp .per{font-family:var(--en)}
+.hero :focus-visible{outline-color:#fff}
+
+/* mini thumb (hero + drawer) with the same placeholder behaviour */
+.thumb{position:relative;width:42px;height:42px;border-radius:11px;overflow:hidden;flex:none;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18)}
+.thumb img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;padding:3px;background:#fff}
+.thumb .ph{background:rgba(255,255,255,.10);color:#d8f2e7}
+.thumb .ph::after{display:none}
+.thumb .ph-ic{width:auto;height:auto;border:0;background:transparent;box-shadow:none;font-size:1.2rem;border-radius:0}
+.thumb .ph-tx{display:none}
+
+/* ============ 5) Sections & headings ============ */
+section.s{padding:4.2rem 0}
+.s.soft{background:var(--soft)}
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.kick{display:block;color:var(--pri);font-size:.8rem;font-weight:800;letter-spacing:.04em;margin-bottom:.5rem}
+html[dir=ltr] .kick{font-size:.76rem;text-transform:uppercase;letter-spacing:.12em}
+h2{font-size:clamp(1.55rem,2.8vw,2.05rem)}
+.shead p{color:var(--mut);max-width:40rem;margin-top:.55rem;font-size:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(278px,1fr));gap:1.25rem}
+
+/* ============ 6) Star rating (تظهر فقط عند وجود تقييم وعدد مراجعات) ============ */
+.stars{position:relative;display:inline-block;direction:ltr;font-size:.88rem;line-height:1;letter-spacing:.06em;color:var(--bd-2);white-space:nowrap}
+.stars .s-fg{position:absolute;top:0;left:0;overflow:hidden;white-space:nowrap;color:var(--star)}
+.rate{display:flex;align-items:center;gap:.4rem;font-size:.83rem;color:var(--mut)}
+.rate b{color:var(--ink);font-weight:700;direction:ltr;font-family:var(--en)}
+.rate:empty{display:none}
+
+/* ============ 7) Product image + placeholder أنيق ============ */
+.pimg{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:linear-gradient(135deg,#f3faf7,#e6f2ed);border-bottom:1px solid var(--bd)}
+.pimg img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;padding:.9rem;transition:transform .4s cubic-bezier(.22,.61,.36,1)}
+@media(hover:hover){.pc:hover .pimg img{transform:scale(1.035)}}
+.pimg.img-bad img{display:none}
+.ph{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.55rem;text-align:center;padding:1rem;color:var(--pri-ink);
+  background:radial-gradient(120% 100% at 50% 0%,#ffffff 0%,#eaf5f0 55%,#dcece5 100%)}
+.ph::after{content:"";position:absolute;inset:0;opacity:.45;
+  background-image:linear-gradient(135deg,rgba(0,128,96,.08) 25%,transparent 25%,transparent 50%,rgba(0,128,96,.08) 50%,rgba(0,128,96,.08) 75%,transparent 75%);
+  background-size:14px 14px}
+.ph-ic{position:relative;z-index:1;width:54px;height:54px;border-radius:15px;background:#fff;border:1px solid var(--pri-line);display:grid;place-items:center;font-size:1.65rem;box-shadow:var(--sh-1)}
+.ph-tx{position:relative;z-index:1;font-size:.79rem;font-weight:700;color:var(--pri-ink);max-width:92%;line-height:1.55}
+.mimg{aspect-ratio:16/10;border:1px solid var(--bd);border-radius:14px;margin-bottom:1.1rem}
+.mimg .pimg{aspect-ratio:16/10;border-bottom:0;border-radius:13px}
+
+/* ============ 8) Filters + product cards ============ */
+.filters{display:inline-flex;gap:.2rem;background:#fff;border:1px solid var(--bd);border-radius:12px;padding:.25rem;box-shadow:var(--sh-1);flex-wrap:wrap}
+.fb{background:transparent;border:0;padding:.5rem .95rem;border-radius:9px;font-size:.88rem;font-weight:600;color:var(--mut);cursor:pointer;transition:background .18s,color .18s}
+.fb:hover{color:var(--ink)}
+.fb.on{background:var(--pri);color:#fff;box-shadow:0 1px 2px rgba(0,128,96,.3)}
+.fb.on:hover{background:var(--pri-h);color:#fff}
+.pc{position:relative;background:#fff;border:1px solid var(--bd);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;box-shadow:var(--sh-1);transition:border-color .22s,box-shadow .22s,transform .22s}
+.pc:hover{border-color:rgba(0,128,96,.45);box-shadow:var(--sh-2)}
+.pc-body{padding:1.05rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.pc-body h3{font-size:1.08rem;font-weight:700;line-height:1.55}
+html[dir=ltr] .pc-body h3{font-size:1.05rem;letter-spacing:-.02em;line-height:1.35}
+.pc-tag{color:var(--pri);font-size:.87rem;font-weight:600;line-height:1.6}
+.pc-desc{color:var(--mut);font-size:.92rem;line-height:1.75;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.badges{display:flex;gap:.35rem;flex-wrap:wrap;align-items:center}
+.tag{font-size:.74rem;font-weight:700;padding:.24rem .55rem;border-radius:6px;background:var(--pri-soft);color:var(--pri-ink);border:1px solid var(--pri-line)}
+.tag.t2{font-weight:600;font-size:.78rem;background:#fff;color:var(--mut);border-color:var(--bd)}
+.tag.aff{background:var(--pri);color:#fff;border-color:var(--pri);font-weight:800}
+.aff-badge{position:absolute;top:.65rem;inset-inline-start:.65rem;z-index:3;display:inline-flex;align-items:center;gap:.35rem;padding:.34rem .7rem;border-radius:99px;background:var(--pri);color:#fff;font-size:.78rem;font-weight:800;line-height:1.3;box-shadow:0 4px 12px rgba(0,128,96,.35);border:1px solid rgba(255,255,255,.55)}
+.tag.sku{font-family:var(--en);direction:ltr;font-size:.72rem;color:var(--mut);background:var(--soft);border-color:var(--bd)}
+.wish{position:absolute;top:.65rem;inset-inline-end:.65rem;z-index:3;width:36px;height:36px;border-radius:50%;border:1px solid var(--bd);background:#fff;color:var(--mut);display:grid;place-items:center;cursor:pointer;box-shadow:var(--sh-1);transition:color .18s,border-color .18s,background .18s,transform .18s}
+.wish svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+.wish:hover{color:var(--wish);border-color:#f3b8c6;transform:scale(1.07)}
+.wish.on{color:#fff;background:var(--wish);border-color:var(--wish)}
+.wish.on svg{fill:#fff;stroke:#fff}
+@keyframes wishPop{0%{transform:scale(1)}45%{transform:scale(1.26)}100%{transform:scale(1)}}
+.wish.on{animation:wishPop .45s cubic-bezier(.22,.61,.36,1)}
+.pc-foot{margin-top:auto;padding-top:.95rem;border-top:1px solid var(--soft);display:flex;flex-direction:column;gap:.7rem}
+.prow{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.price{font-size:1.32rem;font-weight:800;color:var(--ink);font-family:var(--en);letter-spacing:-.03em;white-space:nowrap}
+.price .per{font-size:.82rem;font-weight:700;color:var(--mut);letter-spacing:0;font-family:var(--ar);white-space:nowrap;margin-inline-start:.25rem}
+html[dir=ltr] .price .per{font-family:var(--en)}
+.price.free{font-size:1.05rem;color:var(--pri);font-family:var(--ar)}
+.pnote{font-size:.8rem;font-weight:600;color:var(--mut)}
+.pc-acts{display:flex;gap:.5rem}
+.pc-acts .btn-pri{flex:1}
+@keyframes cardLift{
+  0%{transform:translateY(0) rotate(0deg)}
+  30%{transform:translateY(-6px) rotate(-.4deg)}
+  55%{transform:translateY(-5px) rotate(.28deg)}
+  75%{transform:translateY(-5px) rotate(-.1deg)}
+  100%{transform:translateY(-5px) rotate(0deg)}
+}
+@media(hover:hover){.pc:hover{animation:cardLift .7s cubic-bezier(.22,.61,.36,1) both}}
+
+/* ============ 9) Steps — دليل الشركاء وآلية العمل ============ */
+ol.steps{list-style:none}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem}
+.step{background:#fff;border:1px solid var(--bd);border-radius:var(--r);padding:1.4rem;box-shadow:var(--sh-1);transition:border-color .22s,box-shadow .22s,transform .22s}
+.step:hover{border-color:rgba(0,128,96,.4);box-shadow:var(--sh-2);transform:translateY(-3px)}
+.sn{width:34px;height:34px;border-radius:9px;background:var(--pri);color:#fff;font-weight:800;font-size:.95rem;display:grid;place-items:center;margin-bottom:.85rem;direction:ltr;font-family:var(--en)}
+.step h3{font-size:1.02rem;font-weight:700;margin-bottom:.3rem}
+.step p{color:var(--mut);font-size:.92rem}
+
+/* ============ 10) Affiliate band ============ */
+.band{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--hero-1),var(--hero-2));border-radius:20px;padding:2.6rem;color:#e9f7f1;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.band::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(460px 260px at 92% 8%,rgba(94,234,180,.22),transparent 62%)}
+.band>*{position:relative;z-index:1}
+.band h2{color:#fff}
+.band p{color:rgba(233,247,241,.84);max-width:36rem;margin-top:.55rem}
+.big-pct{display:flex;align-items:baseline;gap:.4rem;color:#fff;font-family:var(--en);font-weight:800;font-size:clamp(3rem,7vw,4.2rem);line-height:1;direction:ltr;margin-bottom:.4rem}
+.big-pct small{font-size:1.1rem;font-weight:700;color:#6ee7b7;letter-spacing:0}
+.af-note{color:#d8f2e7;font-size:.93rem;font-weight:600;max-width:36rem;line-height:1.85}
+.af-note b,.af-note .ltr{color:#fff}
+.dot-sep{opacity:.5;margin:0 .1rem}
+.band .btns{display:flex;flex-direction:column;gap:.65rem;min-width:250px}
+.band :focus-visible{outline-color:#fff}
+.tg-ico{width:19px;height:19px;fill:currentColor;stroke:none}
+
+/* ============ 11) FAQ / Contact ============ */
+.faq{display:grid;gap:.7rem;max-width:54rem}
+details{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:1rem 1.2rem;transition:border-color .2s,box-shadow .2s}
+details[open]{border-color:rgba(0,128,96,.45);box-shadow:var(--sh-1)}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:1rem;font-weight:700;color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--pri);font-size:1.3rem;font-weight:700;line-height:1;flex:none}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin-top:.65rem;font-size:.95rem;line-height:1.85}
+
+.mail-card{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;background:#fff;border:1px solid var(--bd);border-radius:16px;padding:1.2rem 1.4rem;box-shadow:var(--sh-1);max-width:54rem}
+.mail-ic{width:52px;height:52px;border-radius:14px;background:var(--pri-soft);border:1px solid var(--pri-line);display:grid;place-items:center;flex:none}
+.mail-ic svg{width:24px;height:24px;fill:none;stroke:var(--pri);stroke-width:1.8}
+.mail-info{min-width:0;flex:1}
+.mail-info strong{display:block;color:var(--ink);font-size:1.05rem;font-weight:800}
+.mail-info a{display:inline-block;color:var(--pri);font-weight:700;font-family:var(--en);direction:ltr;font-size:1rem;word-break:break-all}
+.mail-info a:hover{text-decoration:underline}
+.mail-acts{display:flex;gap:.5rem;flex-wrap:wrap}
+.copy-btn{position:relative}
+.copy-btn.done{background:var(--pri-soft);border-color:var(--pri-line);color:var(--pri-ink)}
+
+/* ============ 12) Footer ============ */
+footer{background:var(--foot);color:#a9bdb5;padding:3rem 0 1.5rem;font-size:.92rem}
+.fgrid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1.3fr;gap:2rem}
+.fbrand{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;font-size:1.05rem;font-family:var(--en);margin-bottom:.7rem}
+.fbrand .logo{background:var(--pri)}
+.fbrand b{color:#6ee7b7}
+footer p{max-width:26rem;line-height:1.85}
+footer h4{color:#fff;font-size:.82rem;letter-spacing:.04em;font-weight:700;margin-bottom:.9rem}
+html[dir=ltr] footer h4{text-transform:uppercase;letter-spacing:.1em;font-size:.78rem}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+footer a{transition:color .18s}
+footer a:hover{color:#fff}
+.fbot{border-top:1px solid rgba(255,255,255,.12);margin-top:2.3rem;padding-top:1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.86rem}
+
+/* ============ 13) Saved drawer ============ */
+.scrim{position:fixed;inset:0;z-index:100;background:rgba(18,33,28,.5);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.scrim.open{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;inset-inline-end:0;z-index:110;height:100%;width:min(400px,100%);background:#fff;border-inline-start:1px solid var(--bd);box-shadow:var(--sh-3);display:flex;flex-direction:column;transform:translateX(102%);transition:transform .3s cubic-bezier(.4,0,.2,1)}
+html[dir=rtl] .drawer{transform:translateX(-102%)}
+.drawer.open{transform:none}
+.dhead{display:flex;align-items:center;gap:.6rem;padding:1.1rem 1.2rem;border-bottom:1px solid var(--bd)}
+.dhead h3{font-size:1.08rem;font-weight:800}
+.dhead .count{min-width:22px;height:22px;padding:0 .35rem;border-radius:99px;background:var(--pri-soft);border:1px solid var(--pri-line);color:var(--pri-ink);font-size:.75rem;font-weight:800;display:grid;place-items:center;direction:ltr;font-family:var(--en)}
+.x{margin-inline-start:auto;width:34px;height:34px;border-radius:9px;border:1px solid var(--bd);background:#fff;color:var(--ink-2);cursor:pointer;font-size:1rem;line-height:1;transition:.18s;flex:none}
+.x:hover{border-color:var(--ink);color:var(--ink);background:#fafafa}
+.dlist{flex:1;overflow:auto;padding:1rem 1.2rem;display:flex;flex-direction:column;gap:.7rem}
+.ditem{display:flex;align-items:center;gap:.8rem;padding:.75rem;border:1px solid var(--bd);border-radius:12px;background:#fff;box-shadow:var(--sh-1)}
+.ditem .thumb{background:var(--pri-soft);border-color:var(--pri-line)}
+.ditem .thumb .ph{background:var(--pri-soft);color:var(--pri-ink)}
+.dinfo{min-width:0;flex:1}
+.dinfo strong{display:block;color:var(--ink);font-size:.94rem;font-weight:700;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dinfo span{color:var(--mut);font-size:.82rem;font-weight:600}
+.dacts{display:flex;align-items:center;gap:.4rem;flex:none}
+.drem{width:28px;height:28px;border-radius:8px;border:1px solid var(--bd);background:#fff;color:var(--mut);cursor:pointer;font-size:.85rem;line-height:1;transition:.18s}
+.drem:hover{border-color:var(--wish);color:var(--wish);background:#fff5f7}
+.dempty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;text-align:center;padding:2rem 1.5rem;color:var(--mut)}
+.dempty .big-heart{width:64px;height:64px;border-radius:50%;background:var(--soft);border:1px solid var(--bd);display:grid;place-items:center;color:var(--bd-2)}
+.dempty .big-heart svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6}
+.dempty strong{color:var(--ink);font-size:1.02rem;font-weight:700}
+.dempty p{font-size:.92rem;max-width:17rem}
+.dfoot{border-top:1px solid var(--bd);padding:1rem 1.2rem;background:var(--soft)}
+.dfoot p{font-size:.82rem;color:var(--mut);margin-bottom:.7rem}
+
+/* ============ 14) Product modal ============ */
+.mb{position:fixed;inset:0;z-index:120;background:rgba(18,33,28,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:1rem}
+.mb.open{display:flex}
+.mbox{background:#fff;border:1px solid var(--bd);border-radius:18px;width:100%;max-width:600px;max-height:90vh;overflow:auto;padding:1.7rem;box-shadow:var(--sh-3)}
+@keyframes mIn{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+.mb.open .mbox{animation:mIn .26s cubic-bezier(.22,.61,.36,1) both}
+.mhead{display:flex;align-items:flex-start;gap:.95rem;margin-bottom:.9rem}
+.mhead-in{min-width:0;flex:1}
+.mhead h3{font-size:1.3rem;line-height:1.5}
+html[dir=ltr] .mhead h3{letter-spacing:-.025em;line-height:1.3}
+.mrow{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.55rem;align-items:center}
+.mdesc{color:var(--mut);font-size:1rem;line-height:1.9}
+.mfeat{list-style:none;display:grid;gap:.5rem;margin-top:1.1rem}
+.mfeat li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);background:var(--soft);border:1px solid var(--bd);padding:.6rem .85rem;border-radius:10px;line-height:1.75}
+.mfeat li::before{content:"✓";color:var(--pri);font-weight:800;flex:none}
+.mbuy{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--bd);display:grid;gap:.65rem}
+.mrow2{display:flex;gap:.65rem;align-items:stretch}
+.mrow2 .btn{flex:1}
+.mprice{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.mprice .price{font-size:1.6rem}
+.mnote{font-size:.84rem;color:var(--mut);font-weight:600}
+.wish-round{width:44px;height:44px;border-radius:12px;position:static;flex:none}
+.wish-round svg{width:20px;height:20px}
+
+/* ============ 15) Reveal on scroll ============ */
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.js .rv.in{opacity:1;transform:none}
+.js .grid>.rv:nth-child(2){transition-delay:.05s}
+.js .grid>.rv:nth-child(3){transition-delay:.1s}
+.js .grid>.rv:nth-child(4){transition-delay:.15s}
+.js .grid>.rv:nth-child(5){transition-delay:.2s}
+.js .grid>.rv:nth-child(6){transition-delay:.25s}
+
+/* ============ 16) Responsive ============ */
+@media(max-width:980px){
+  .hero-in{grid-template-columns:1fr;gap:2.2rem}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:880px){
+  .nav-toggle{display:inline-flex}
+  .menu{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;background:#fff;border-bottom:1px solid var(--bd);box-shadow:var(--sh-2);padding:.35rem 0;z-index:5}
+  .menu.open{display:flex}
+  .menu a{padding:.85rem 1.2rem;border-top:1px solid var(--soft);font-size:.98rem}
+  section.s{padding:3.2rem 0}
+  .hero{padding:3.2rem 0 3rem}
+}
+@media(max-width:620px){
+  .abar .ab-3{display:none}
+  .band{padding:1.8rem}
+  .band .btns{width:100%}
+  .fgrid{grid-template-columns:1fr;gap:1.6rem}
+  .mbox{padding:1.3rem}
+  .saved-btn .lbl{display:none}
+  .saved-btn{padding:.5rem .6rem}
+  .mail-card{padding:1.1rem}
+}
+@media(max-width:480px){
+  .brand{font-size:.98rem}
+  .logo{width:32px;height:32px;border-radius:9px}
+  .lang-btn{padding:.45rem .62rem;font-size:.82rem}
+  .nav{gap:.6rem}
+  .pc-acts{flex-direction:column}
+}
+@media(max-width:420px){
+  .abar .ab-2{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+
+/* ============ 17) Language switch crossfade (motion-safe only) ============ */
+@media(prefers-reduced-motion:no-preference){
+  body{transition:opacity .22s ease}
+  html.lang-anim body{opacity:.25;transition:opacity .13s ease}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ Announcement bar ============ -->
+<div class="abar">
+  <span data-i18n="ab1">تسليم رقمي فوري</span><span class="sep">·</span><span class="ab-2"><span data-i18n="ab2">دفع آمن عبر Whop</span><span class="sep">·</span></span><span class="ab-3" data-i18n="ab3">عمولة شركاء هدهد <b class="ltr">50%</b></span>
+</div>
+
+<!-- ============ Header ============ -->
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="brand"><img class="logo" src="https://pub-d2160980489f44aebaef77ba2a6b24f9.r2.dev/photo/logo/logo2.png" alt="Hodhod Digital" width="36" height="36" decoding="async" onerror="this.onerror=null;this.src='photo/logo/logo2.png';"><span>Hodhod<b>.Digital</b></span></a>
+    <nav class="menu" id="navMenu" aria-label="القائمة الرئيسية">
+      <a href="#products" data-i18n="nav_products">المنتجات الرقمية</a>
+      <a id="navAff" href="https://whop.com/hodhod/" target="_blank" rel="noopener" data-i18n="nav_affiliate">شركاء هدهد</a>
+      <a href="#process" data-i18n="nav_process">آلية العمل</a>
+      <a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+    </nav>
+    <div class="acts">
+      <button type="button" class="saved-btn" id="savedBtn" aria-label="المحفوظات (لا يوجد بعد)" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5l-1.3-1.2C6 15.2 3 12.5 3 9.2 3 6.6 5 4.6 7.6 4.6c1.5 0 2.9.7 3.7 1.8l.7.9.7-.9c.8-1.1 2.2-1.8 3.7-1.8C19 4.6 21 6.6 21 9.2c0 3.3-3 6-7.7 10.1L12 20.5z"/></svg>
+        <span class="lbl" data-i18n="nav_saved">المحفوظات</span>
+        <span class="count ltr" id="savedCount">0</span>
+      </button>
+      <button type="button" class="lang-btn" id="langBtn" aria-label="التبديل إلى الإنجليزية">EN</button>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="القائمة" data-i18n-aria="aria_menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ Hero ============ -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="rv">
+      <span class="pill"><i class="dot" aria-hidden="true"></i><span data-i18n="hero_pill">منتجات رقمية بوصول فوري</span></span>
+      <h1 data-i18n="hero_h1">أدوات وكتب واشتراكات رقمية <span class="gt">تصلك في دقائق</span></h1>
+      <p class="lead" data-i18n="hero_lead">ادفع بأمان على منصة Whop واحصل على منتجك أونلاين مباشرة — بلا شحن ولا انتظار. ولديك أيضاً «شركاء هدهد»: عمولة ثابتة <span class="ltr">50%</span> على كل عملية بيع تتم عبر رابطك.</p>
+      <div class="cta">
+        <a class="btn btn-light" href="#products" data-i18n="hero_b1">تصفح المنتجات</a>
+        <a class="btn btn-line" href="#affiliate" data-i18n="hero_b2">انضم إلى شركاء هدهد</a>
+      </div>
+      <div class="hstats">
+        <div><b id="stProdCount">4</b><span data-i18n="st1">منتجات رقمية</span></div>
+        <div><b data-i18n="st2v">فوري</b><span data-i18n="st2">تسليم أونلاين</span></div>
+        <div><b class="ltr">50%</b><span data-i18n="st3">عمولة الشركاء</span></div>
+      </div>
+    </div>
+    <aside class="hero-card rv" aria-label="منتجات مميزة">
+      <div class="hc-head"><strong data-i18n="pop_title">منتجاتنا الآن</strong><a href="#products" data-i18n="pop_all">عرض الكل</a></div>
+      <div id="heroList"></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ Digital Products ============ -->
+<section class="s soft" id="products">
+  <div class="wrap">
+    <div class="shead rv">
+      <div>
+        <span class="kick" data-i18n="pr_kick">المنتجات الرقمية</span>
+        <h2 data-i18n="pr_title">أدوات وكتب واشتراكات جاهزة خلال دقائق</h2>
+        <p data-i18n="pr_text">يصلك كل منتج أونلاين مباشرة بعد إتمام الدفع على Whop. اضغط على البطاقة لعرض التفاصيل، أو على أيقونة القلب لحفظ المنتج والعودة إليه لاحقاً.</p>
+      </div>
+      <div class="filters" role="group" aria-label="تصفية المنتجات">
+        <button type="button" class="fb on" data-f="all" aria-pressed="true" data-i18n="f_all">الكل</button>
+        <button type="button" class="fb" data-f="tool" aria-pressed="false" data-i18n="f_tool">أدوات</button>
+        <button type="button" class="fb" data-f="book" aria-pressed="false" data-i18n="f_book">كتب</button>
+        <button type="button" class="fb" data-f="subscription" aria-pressed="false" data-i18n="f_sub">اشتراكات</button>
+      </div>
+    </div>
+    <div class="grid" id="pgrid"></div>
+  </div>
+</section>
+
+<!-- ============ Affiliate — دليل عملي ============ -->
+<section class="s" id="affiliate">
+  <div class="wrap">
+    <div class="band rv">
+      <div>
+        <span class="kick" style="color:#6ee7b7" data-i18n="af_kick">شركاء هدهد</span>
+        <div class="big-pct"><span class="ltr" id="afPct">50%</span><small data-i18n="af_pct_note">عمولة ثابتة</small></div>
+        <h2 data-i18n="af_title">الحساب والرابط ملكك أنت — على Whop</h2>
+        <p data-i18n="af_text">الترويج يتم بالكامل عبر حسابك أنت على منصة <span class="ltr">whop.com</span>: تسجّل الدخول ببريدك الإلكتروني، وتنسخ رابط الإحالة الخاص بك لأي منتج، وتحصل على <span class="ltr">50%</span> من كل عملية بيع تتم عبره. الحساب والرابط ولوحة الأرباح كلها في Whop باسمك، ونحن لا نمرّ في الوسط ولا نطلب منك أي بيانات دفع.</p>
+        <p class="af-note" id="afNote"></p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-light big" id="afPage" href="https://whop.com/hodhod/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h7L19 10.5v8a1.5 1.5 0 0 1-1.5 1.5h-12A1.5 1.5 0 0 1 4 18.5z"/><path d="M12 4v6.5h6.8"/></svg>
+          <span data-i18n="af_page">الصفحة الكاملة لشركاء هدهد</span>
+        </a>
+        <a class="btn btn-line big" id="whopBtn" href="https://whop.com/hodhod/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3.5h6.5V10"/><path d="M20.5 3.5L11 13"/><path d="M19 14.5v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2h4"/></svg>
+          <span data-i18n="af_whop">انضم عبر Whop</span>
+        </a>
+        <a class="btn btn-line big" id="tgBtn" href="https://t.me/HodhodAcademy" target="_blank" rel="noopener">
+          <svg class="tg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3L19 18.6c-.2 1-.8 1.2-1.6.8l-4.3-3.2-2.1 2c-.2.2-.4.4-.9.4l.3-4.4 8-7.2c.3-.3-.1-.5-.5-.2l-9.9 6.2-4.3-1.3c-.9-.3-.9-.9.2-1.4L20.7 3.2c.8-.3 1.4.2 1.2 1.1z"/></svg>
+          <span data-i18n="af_tg">قناة الشركاء على تيليغرام</span>
+        </a>
+        <a class="btn btn-line big" id="afMail" href="mailto:info@hodhod.academy" data-i18n="af_mail">اسألنا بالبريد الإلكتروني</a>
+      </div>
+    </div>
+
+    <div class="shead rv" style="margin-top:3rem">
+      <div>
+        <span class="kick" data-i18n="af_steps_kick">دليل عملي</span>
+        <h2 data-i18n="af_steps_title">أربع خطوات وتبدأ الترويج</h2>
+        <p data-i18n="af_steps_text">لا تحتاج إلى خبرة تقنية: حساب على Whop، رابط تنسخه، ومكان تنشر فيه.</p>
+      </div>
+    </div>
+    <ol class="steps" id="afSteps"></ol>
+
+    <div class="shead rv" style="margin-top:3rem">
+      <div>
+        <span class="kick" data-i18n="af_faq_kick">أسئلة المسوّقين</span>
+        <h2 data-i18n="af_faq_title">ما يريد المسوّق معرفته قبل أن يبدأ</h2>
+      </div>
+    </div>
+    <div class="faq rv" id="afFaqList"></div>
+  </div>
+</section>
+
+<!-- ============ How It Works ============ -->
+<section class="s soft" id="process">
+  <div class="wrap">
+    <div class="shead rv">
+      <div>
+        <span class="kick" data-i18n="hw_kick">آلية العمل</span>
+        <h2 data-i18n="hw_title">من الاختيار إلى التسليم في أربع خطوات</h2>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="sn">1</div><h3 data-i18n="h1t">اختر منتجك</h3><p data-i18n="h1d">تصفح المتجر واضغط على أي بطاقة لعرض التفاصيل والمزايا والسعر.</p></div>
+      <div class="step rv"><div class="sn">2</div><h3 data-i18n="h2t">ادفع بأمان</h3><p data-i18n="h2d">تتم عملية الدفع كاملة على منصة Whop عبر صفحة المنتج.</p></div>
+      <div class="step rv"><div class="sn">3</div><h3 data-i18n="h3t">استلم الوصول فوراً</h3><p data-i18n="h3d">يصلك المنتج أو التفعيل أونلاين مباشرة بعد إتمام الدفع.</p></div>
+      <div class="step rv"><div class="sn">4</div><h3 data-i18n="h4t">دعم مستمر</h3><p data-i18n="h4d">لأي سؤال بعد الشراء راسلنا على البريد وسنساعدك في أقرب وقت.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="s" id="faq">
+  <div class="wrap">
+    <div class="shead rv">
+      <div>
+        <span class="kick" data-i18n="fq_kick">الأسئلة الشائعة</span>
+        <h2 data-i18n="fq_title">أسئلة متكررة</h2>
+      </div>
+    </div>
+    <div class="faq rv" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section class="s soft" id="contact">
+  <div class="wrap">
+    <div class="shead rv">
+      <div>
+        <span class="kick" data-i18n="ct_kick">تواصل معنا</span>
+        <h2 data-i18n="ct_title">قنوات التواصل الرسمية: البريد وتيليغرام</h2>
+        <p data-i18n="ct_text">لأي سؤال عن منتج أو طلب أو الانضمام إلى شركاء هدهد، راسلنا على البريد التالي أو عبر قناتنا الرسمية على تيليغرام وسنرد عليك في أقرب وقت.</p>
+      </div>
+    </div>
+    <div class="mail-card rv">
+      <span class="mail-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.8 6.6l8.2 6 8.2-6"/></svg></span>
+      <span class="mail-info">
+        <strong data-i18n="ct_mail_lbl">البريد الإلكتروني</strong>
+        <a id="emailLink" class="ltr" href="mailto:info@hodhod.academy">info@hodhod.academy</a>
+      </span>
+      <span class="mail-acts">
+        <a class="btn btn-pri sm" id="emailBtn" href="mailto:info@hodhod.academy" data-i18n="ct_mail">أرسل رسالة</a>
+        <button type="button" class="btn btn-ghost sm copy-btn" id="copyBtn" data-i18n="ct_copy">نسخ البريد</button>
+        <a class="btn btn-ghost sm" id="ctTg" href="https://t.me/HodhodAcademy" target="_blank" rel="noopener" data-i18n="ct_tg">تيليغرام</a>
+      </span>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ Footer ============ -->
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="fbrand"><span class="logo">H</span><span>Hodhod<b>.Digital</b></span></div>
+        <p data-i18n="ft_about">متجر منتجات رقمية بوصول فوري: أدوات وكتب واشتراكات، تُسلَّم أونلاين مباشرة بعد الدفع الآمن على Whop.</p>
+      </div>
+      <div>
+        <h4 data-i18n="ft_shop">المتجر</h4>
+        <ul>
+          <li><a href="#products" data-i18n="ft_all">كل المنتجات</a></li>
+          <li><a href="#products" data-jump="tool" data-i18n="ft_tools">أدوات</a></li>
+          <li><a href="#products" data-jump="book" data-i18n="ft_books">كتب</a></li>
+          <li><a href="#products" data-jump="subscription" data-i18n="ft_subs">اشتراكات</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="ft_aff">شركاء هدهد</h4>
+        <ul>
+          <li><a id="ftAffProgram" href="https://whop.com/hodhod/" target="_blank" rel="noopener" data-i18n="ft_aff_program">برنامج شركاء هدهد</a></li>
+          <li><a id="ftAffComm" href="https://whop.com/hodhod/" target="_blank" rel="noopener" data-i18n="ft_aff_commission">عمولة <span class="ltr">50%</span></a></li>
+          <li><a href="#affiliate" data-i18n="ft_aff_guide">دليل سريع في هذه الصفحة</a></li>
+          <li><a id="ftTg" href="https://t.me/HodhodAcademy" target="_blank" rel="noopener" data-i18n="ft_aff_tg">قناة تيليغرام</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="ft_contact">التواصل</h4>
+        <ul>
+          <li><a id="footEmail" class="ltr" href="mailto:info@hodhod.academy">info@hodhod.academy</a></li>
+          <li><a id="footTg" class="ltr" href="https://t.me/HodhodAcademy" target="_blank" rel="noopener">t.me/HodhodAcademy</a></li>
+          <li><a href="https://hodhod.academy" target="_blank" rel="noopener" data-i18n="ft_academy">أكاديمية هدهد</a></li>
+          <li><a href="https://ai.hodhod.academy/" target="_blank" rel="noopener" class="ltr">ai.hodhod.academy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© <span id="yr" class="ltr">2026</span> <span data-i18n="ft_copy">هدهد ديجيتال. جميع الحقوق محفوظة.</span></span>
+      <span data-i18n="ft_whop">دفع آمن عبر Whop.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ Saved drawer ============ -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <div class="dhead">
+    <h3 id="drawerTitle" data-i18n="dw_title">المحفوظات</h3>
+    <span class="count" id="drawerCount">0</span>
+    <button type="button" class="x" id="drawerClose" aria-label="إغلاق المحفوظات" data-i18n-aria="aria_dw_close">✕</button>
+  </div>
+  <div class="dlist" id="drawerList"></div>
+  <div class="dfoot">
+    <p data-i18n="dw_note">تُحفظ المنتجات في هذا المتصفح فقط، فتبقى موجودة في زيارتك القادمة.</p>
+    <a class="btn btn-ghost big" href="#products" id="drawerBrowse" data-i18n="dw_browse">تصفح كل المنتجات</a>
+  </div>
+</aside>
+
+<!-- ============ Product modal ============ -->
+<div class="mb" id="mb" aria-hidden="true">
+  <div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+    <div class="mimg" id="mimgWrap"></div>
+    <div class="mhead">
+      <div class="mhead-in">
+        <h3 id="mtitle"></h3>
+        <div class="mrow" id="mmeta"></div>
+      </div>
+      <button type="button" class="x" id="mx" aria-label="إغلاق التفاصيل" data-i18n-aria="aria_m_close">✕</button>
+    </div>
+    <div class="rate" id="mrate" style="margin:.4rem 0 .8rem"></div>
+    <p class="mdesc" id="mdesc"></p>
+    <ul class="mfeat" id="mfeat"></ul>
+    <div class="mbuy">
+      <div class="mprice"><span class="price" id="mprice"></span><span class="mnote" id="mnote"></span></div>
+      <a class="btn btn-pri big" id="mbuybtn" target="_blank" rel="noopener" href="#">اشترِ الآن</a>
+      <div class="mrow2">
+        <a class="btn btn-ghost" id="maskbtn" href="mailto:info@hodhod.academy" data-i18n="m_ask">اسأل عن هذا المنتج بالبريد</a>
+        <button type="button" class="wish wish-round" id="mwish" aria-pressed="false" aria-label="حفظ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5l-1.3-1.2C6 15.2 3 12.5 3 9.2 3 6.6 5 4.6 7.6 4.6c1.5 0 2.9.7 3.7 1.8l.7.9.7-.9c.8-1.1 2.2-1.8 3.7-1.8C19 4.6 21 6.6 21 9.2c0 3.3-3 6-7.7 10.1L12 20.5z"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+/* ============================================================
+   ✉️ 1) التواصل — قناتان رسميتان فقط: البريد الإلكتروني وتيليغرام
+      Contact — only two official channels: email and Telegram
+   ============================================================ */
+var EMAIL = "info@hodhod.academy";
+
+/* ============================================================
+   🔗 2) الروابط — عدّل هنا  ·  Links (Whop / صور R2 / تيليغرام / AI)
+   ============================================================ */
+var LINKS = {
+  whop:     "https://whop.com/hodhod",                                        /* متجر Whop */
+  imgBase:  "https://pub-d2160980489f44aebaef77ba2a6b24f9.r2.dev/photo/",     /* مجلد الصور على R2 — المضيف aebaef مُتحقَّق منه (200) */
+  telegram: "https://t.me/HodhodAcademy",                                     /* قناة/مجموعة شركاء هدهد على تيليغرام */
+  logo:     "https://pub-d2160980489f44aebaef77ba2a6b24f9.r2.dev/photo/logo/logo2.png",  /* الشعار الرسمي على R2 */
+  logoLocal:"photo/logo/logo2.png",                                           /* بديل محلي للشعار */
+  academy:  "https://hodhod.academy",
+  ai:       "https://ai.hodhod.academy/"
+};
+
+/* ============================================================
+   🤝 3) شركاء هدهد — دليل عملي  ·  Hodhod Partners
+   الروابط تُضبط هنا مرة واحدة وتُحقن في الأزرار عند كل لغة.
+   ============================================================ */
+var AFFILIATE = {
+  commission: 50,                                 /* العمولة الثابتة % — تُعرض في الصندوق */
+  whop:       "https://whop.com/hodhod/",         /* صفحة الانضمام إلى شركاء هدهد على Whop */
+  page:       "https://whop.com/hodhod/",         /* أزرار «برنامج الشركاء» في القائمة والتذييل */
+  telegram:   LINKS.telegram,                     /* قناة/مجموعة شركاء هدهد على تيليغرام */
+  email:      EMAIL
+};
+
+/* خطوات الدليل (مرقّمة تلقائياً) — {products} يُستبدل بأسماء المنتجات من الجدول.
+   النصوص موثوقة وتُعرض كـ HTML، لذا يمكن استخدام عنصر بعزله class="ltr" بداخلها. */
+var AF_STEPS = [
+  {t:"سجّل الدخول على Whop",
+   d:'ادخل إلى <span class="ltr">whop.com</span> وسجّل الدخول ببريدك الإلكتروني. إن لم يكن لديك حساب فأنشئ واحداً مجاناً — لا يحتاج إلى بطاقة ولا إلى موافقة منا.',
+   tEn:"Sign in to Whop",
+   dEn:'Go to <span class="ltr">whop.com</span> and sign in with your email. If you do not have an account yet, create one for free — no card and no approval needed from us.'},
+
+  {t:"ابحث عن منتجاتنا",
+   d:'ابحث في Whop عن: {products} — أو افتح متجرنا <span class="ltr">whop.com/hodhod</span> وستجدها كلها هناك.',
+   tEn:"Find our products",
+   dEn:'Search Whop for: {products} — or open our store at <span class="ltr">whop.com/hodhod</span> where they are all listed.'},
+
+  {t:"انسخ رابط الإحالة الخاص بك",
+   d:'من صفحة المنتج اضغط زر المشاركة أو <span class="ltr">Affiliate</span> في Whop وانسخ الرابط الذي يحمل معرفك أنت. هذا الرابط وحسابك ولوحة أرباحك كلها ملكك، وتُصرف العمولة من Whop مباشرة.',
+   tEn:"Copy your own referral link",
+   dEn:'On the product page press Whop\'s share/affiliate button and copy the link that carries your own ID. That link, your account and your earnings dashboard are all yours, and Whop pays the commission directly.'},
+
+  {t:"انضم إلى قناة شركاء هدهد على تيليغرام",
+   d:'في <span class="ltr">t.me/HodhodAcademy</span> تصلك التحديثات والمواد التسويقية والإعلانات الجديدة. ولأي سؤال خاص راسلنا على <span class="ltr">info@hodhod.academy</span>.',
+   tEn:"Join the Hodhod Partners channel on Telegram",
+   dEn:'At <span class="ltr">t.me/HodhodAcademy</span> you get updates, marketing material and new launches. For any private question email us at <span class="ltr">info@hodhod.academy</span>.'}
+];
+
+/* أسئلة تطمئن المسوّق — نصوص موثوقة تُعرض كـ HTML، و{products} متاح فيها */
+var AF_FAQS = [
+  {q:"هل أدفع شيئاً لأبدأ الترويج؟",
+   a:'لا. إنشاء حساب على <span class="ltr">whop.com</span> مجاني، ونسخ رابط الإحالة مجاني، ولا يوجد اشتراك أو رسوم. أنت تربح <span class="ltr">50%</span> من كل عملية بيع ولا تدفع شيئاً.',
+   qEn:"Do I pay anything to start promoting?",
+   aEn:'No. Creating an account on <span class="ltr">whop.com</span> is free, copying your referral link is free, and there is no subscription or fee. You earn <span class="ltr">50%</span> of every sale and pay nothing.'},
+
+  {q:"لمن يعود الحساب ورابط الإحالة؟",
+   a:'لك وحدك. تسجّل ببريدك الشخصي على Whop، والرابط ولوحة المبيعات والأرباح كلها داخل حسابك أنت على المنصة. نحن لا نحتفظ بنسخة من رابطك ولا نمرّ بينك وبين Whop.',
+   qEn:"Who owns the account and the referral link?",
+   aEn:'You do. You sign in with your own email on Whop, and the link, the sales dashboard and the earnings all live inside your own account there. We keep no copy of your link and never sit between you and Whop.'},
+
+  {q:"متى وكيف أستلم عمولتي؟",
+   a:'العمولات تُحتسب وتُصرف من منصة Whop وفق نظامها، وتظهر حالة كل عملية في لوحة التحكم داخل حسابك. لأي استفسار عن دفعة معيّنة راسلنا على <span class="ltr">info@hodhod.academy</span> ونساعدك في المتابعة.',
+   qEn:"When and how do I get paid?",
+   aEn:'Commissions are tracked and paid out by Whop according to its own schedule, and the status of each sale appears in your account dashboard. For a question about a specific payout email us at <span class="ltr">info@hodhod.academy</span> and we will help you follow up.'},
+
+  {q:"هل أحتاج إلى موقع أو عدد متابعين معيّن؟",
+   a:'لا. يكفي حساب على Whop ومكان تنشر فيه رابطك: قناة تيليغرام، حساب إنستغرام أو تيك توك، مدونة أو مجموعة مهتمين… أي وسيلة تصل بها إلى أشخاص يحتاجون المنتج.',
+   qEn:"Do I need a website or a certain follower count?",
+   aEn:'No. A Whop account plus any place to publish your link is enough: a Telegram channel, an Instagram or TikTok account, a blog or an interested community — any audience that needs the product.'},
+
+  {q:"ما المنتجات التي أستطيع الترويج لها؟",
+   a:'كل منتجات المتجر بعمولة واحدة ثابتة <span class="ltr">50%</span>: {products}. يمكنك الترويج لمنتج واحد أو لها كلها، ولكل منتج رابط إحالة خاص به.',
+   qEn:"Which products can I promote?",
+   aEn:'Every product in the store at one flat <span class="ltr">50%</span> commission: {products}. Promote one or all of them — each product has its own referral link.'}
+];
+
+/* ============================================================
+   📦 4) جدول المنتجات — 30 عموداً  ·  Products table (30 columns)
+   ------------------------------------------------------------
+   #   العمود          الوصف  ·  Column
+   1   id              المعرف / SKU            (BC-01, MC-01, AWS-01, AI-01)
+   2   type            النوع: tool | book | subscription
+   3   status          الحالة: active | hidden
+   4   featured        يظهر في قائمة الواجهة؟ true | false
+   5   order           ترتيب العرض             (رقم)
+   6   ic              أيقونة رمزية (تظهر داخل البديل البصري)
+   7   image           رابط الصورة — اتركه "" ليظهر بديل بصري أنيق
+   8   imageAlt        النص البديل للصورة (ar)
+   9   imageAltEn      النص البديل للصورة (en)
+   10  name            الاسم (ar)
+   11  nameEn          الاسم (en)
+   12  tagline         سطر مختصر تحت الاسم (ar)
+   13  taglineEn       سطر مختصر تحت الاسم (en)
+   14  desc            الوصف (ar)
+   15  descEn          الوصف (en)
+   16  features        قائمة المزايا (ar)
+   17  featuresEn      قائمة المزايا (en)
+   18  price           السعر (رقم فقط — "" = مجاني)
+   19  currency        العملة                  (USD)
+   20  period          مدة الاشتراك: "" | "month"
+   21  priceNote       سطر التسليم (ar)
+   22  priceNoteEn     سطر التسليم (en)
+   23  badge           شارة اختيارية (اتركها "" لإخفائها)
+   24  url             رابط الشراء على Whop
+   25  cta             نص زر الشراء (ar — "" = الافتراضي)
+   26  ctaEn           نص زر الشراء (en — "" = الافتراضي)
+   27  rating          التقييم من 5 ("" = إخفاء النجوم والـ Schema)
+   28  reviewCount     عدد التقييمات ("" = إخفاء النجوم والـ Schema)
+   29  commission      عمولة شركاء هدهد %
+   30  schemaType      نوع البيانات المنظمة (Product / Book / SoftwareApplication)
+   ------------------------------------------------------------
+   ⚠️ إذا كان rating أو reviewCount فارغاً ⇒ النجوم و AggregateRating تختفي تلقائياً.
+   ============================================================ */
+var PRODUCTS = [
+  { /* 1 */ id:"BC-01",
+    /* 2 */ type:"tool",                      /* 3 */ status:"active",
+    /* 4 */ featured:true,                    /* 5 */ order:1,
+    /* 6 */ ic:"🧾",
+    /* 7 */ image: LINKS.imgBase + "billcreep/Bill%20Creep%20Tracker%20(1).png",
+    /* 8 */ imageAlt:"واجهة برنامج BillCreep لتتبع الفواتير والاشتراكات",
+    /* 9 */ imageAltEn:"BillCreep interface for tracking bills and subscriptions",
+    /* 10 */ name:"بيل كريب — BillCreep",      /* 11 */ nameEn:"BillCreep",
+    /* 12 */ tagline:"تتبّع فواتيرك واشتراكاتك قبل أن تفاجئك",
+    /* 13 */ taglineEn:"Track bills and subscriptions before they surprise you",
+    /* 14 */ desc:"تتبّع الفواتير والاشتراكات في مكان واحد، مع تذكير قبل كل موعد استحقاق ونظرة واضحة على مصروفات الشهر.",
+    /* 15 */ descEn:"Track bills and subscriptions in one place, with reminders before every due date and a clear view of your monthly spending.",
+    /* 16 */ features:["كل الفواتير والاشتراكات في لوحة واحدة","تذكيرات قبل مواعيد الاستحقاق","نظرة واضحة على مصروفات الشهر","يعمل على أي جهاز"],
+    /* 17 */ featuresEn:["All bills and subscriptions in one dashboard","Reminders before due dates","A clear monthly spending overview","Works on any device"],
+    /* 18 */ price:9,                          /* 19 */ currency:"USD",
+    /* 20 */ period:"",
+    /* 21 */ priceNote:"وصول فوري أونلاين",    /* 22 */ priceNoteEn:"Instant online access",
+    /* 23 */ badge:"",
+    /* 24 */ url: LINKS.whop + "/billcreep/",
+    /* 25 */ cta:"",                           /* 26 */ ctaEn:"",
+    /* 27 */ rating:"",                        /* 28 */ reviewCount:"",
+    /* 29 */ commission:50,
+    /* 30 */ schemaType:"SoftwareApplication" },
+
+  { /* 1 */ id:"MC-01",
+    /* 2 */ type:"tool",                      /* 3 */ status:"active",
+    /* 4 */ featured:true,                    /* 5 */ order:2,
+    /* 6 */ ic:"🍽️",
+    /* 7 */ image: LINKS.imgBase + "mealcraft/logo.png",
+    /* 8 */ imageAlt:"شعار نظام MealCraft لتخطيط الوجبات",
+    /* 9 */ imageAltEn:"MealCraft meal planner logo",
+    /* 10 */ name:"ميل كرافت — MealCraft",     /* 11 */ nameEn:"MealCraft",
+    /* 12 */ tagline:"خطط وجبات أسبوعك وقائمة تسوقك تلقائياً",
+    /* 13 */ taglineEn:"Plan your week and build your shopping list automatically",
+    /* 14 */ desc:"نظام عملي لتخطيط الوجبات الأسبوعية مع قوائم تسوق تلقائية ومنظمة وأفكار وجبات صحية ومتوازنة.",
+    /* 15 */ descEn:"A practical planner for weekly meals with automatic, organized shopping lists and healthy, balanced meal ideas.",
+    /* 16 */ features:["خطط لأسبوع كامل من الوجبات في دقائق","قوائم تسوق تلقائية ومنظمة","أفكار وجبات صحية ومتوازنة","وصول فوري أونلاين"],
+    /* 17 */ featuresEn:["Plan a full week of meals in minutes","Automatic, organized shopping lists","Healthy and balanced meal ideas","Instant online access"],
+    /* 18 */ price:10,                         /* 19 */ currency:"USD",
+    /* 20 */ period:"",
+    /* 21 */ priceNote:"وصول فوري أونلاين",    /* 22 */ priceNoteEn:"Instant online access",
+    /* 23 */ badge:"",
+    /* 24 */ url: LINKS.whop + "/mealcraft-20/",
+    /* 25 */ cta:"",                           /* 26 */ ctaEn:"",
+    /* 27 */ rating:"",                        /* 28 */ reviewCount:"",
+    /* 29 */ commission:50,
+    /* 30 */ schemaType:"SoftwareApplication" },
+
+  { /* 1 */ id:"AWS-01",
+    /* 2 */ type:"book",                      /* 3 */ status:"active",
+    /* 4 */ featured:true,                    /* 5 */ order:3,
+    /* 6 */ ic:"🧩",
+    /* 7 */ image: LINKS.imgBase + "Amazing/Cover.png",
+    /* 8 */ imageAlt:"غلاف كتاب Amazing World of Science",
+    /* 9 */ imageAltEn:"Amazing World of Science book cover",
+    /* 10 */ name:"عالم العلوم المذهل",        /* 11 */ nameEn:"Amazing World of Science",
+    /* 12 */ tagline:"150 لغز كلمات علمية بحروف كبيرة",
+    /* 13 */ taglineEn:"150 large-print science word search puzzles",
+    /* 14 */ desc:"150 لغز كلمات متقاطعة علمية بحروف كبيرة — استرخِ واستكشف مواضيع علمية متنوعة ودرِّب ذهنك.",
+    /* 15 */ descEn:"150 large-print science word search puzzles — relax, explore varied science themes and sharpen your mind.",
+    /* 16 */ features:["150 لغز كلمات متقاطعة بحروف كبيرة وواضحة","مواضيع علمية متنوعة وممتعة","استرخاء واستكشاف وتدريب للذهن","تحميل فوري بعد الشراء"],
+    /* 17 */ featuresEn:["150 large-print science word search puzzles","Fun and varied science themes","Relax, explore and sharpen your mind","Instant download after purchase"],
+    /* 18 */ price:9,                          /* 19 */ currency:"USD",
+    /* 20 */ period:"",
+    /* 21 */ priceNote:"تحميل فوري",           /* 22 */ priceNoteEn:"Instant download",
+    /* 23 */ badge:"",
+    /* 24 */ url: LINKS.whop + "/amazing-world-of-science/",
+    /* 25 */ cta:"",                           /* 26 */ ctaEn:"",
+    /* 27 */ rating:"",                        /* 28 */ reviewCount:"",
+    /* 29 */ commission:50,
+    /* 30 */ schemaType:"Book" },
+
+  { /* 1 */ id:"AI-01",
+    /* 2 */ type:"subscription",              /* 3 */ status:"active",
+    /* 4 */ featured:true,                    /* 5 */ order:4,
+    /* 6 */ ic:"🤖",
+    /* 7 */ image: LINKS.logo,                 /* لا غلاف مخصّص: الشعار الرسمي من R2، ثم البديل المحلي، ثم الأيقونة */
+    imageFb:[LINKS.logoLocal],
+    affiliate:true,                         /* يُظهر شارة الأفلييت على البطاقة */
+    /* 8 */ imageAlt:"منصة هدهد للذكاء الاصطناعي ai.hodhod.academy",
+    /* 9 */ imageAltEn:"ai.hodhod.academy AI platform",
+    /* 10 */ name:"هدهد للذكاء الاصطناعي — ai.hodhod.academy",
+    /* 11 */ nameEn:"ai.hodhod.academy",
+    /* 12 */ tagline:"أدوات ذكاء اصطناعي جاهزة في متصفحك",
+    /* 13 */ taglineEn:"Ready-to-use AI tools in your browser",
+    /* 14 */ desc:"اشتراك شهري في منصة هدهد للذكاء الاصطناعي: أدوات جاهزة في متصفحك تُسرّع الكتابة والتلخيص والتحليل والبحث في مهامك اليومية.",
+    /* 15 */ descEn:"A monthly subscription to the Hodhod AI platform: browser-based tools that speed up writing, summarizing, analysis and research in your daily work.",
+    /* 16 */ features:["أدوات ذكاء اصطناعي متنوعة في مكان واحد","تعمل مباشرة من المتصفح بلا تثبيت","تحديثات مستمرة طوال مدة الاشتراك","دعم عبر البريد الإلكتروني"],
+    /* 17 */ featuresEn:["A range of AI tools in one place","Runs in your browser, no installation","Continuous updates during your subscription","Support by email"],
+    /* 18 */ price:13,                         /* 19 */ currency:"USD",
+    /* 20 */ period:"month",
+    /* 21 */ priceNote:"يُجدَّد الاشتراك شهرياً", /* 22 */ priceNoteEn:"Renews monthly",
+    /* 23 */ badge:"",
+    /* 24 */ url: LINKS.whop + "/ai-hodhod-academy/",
+    /* 25 */ cta:"اشترك الآن",                 /* 26 */ ctaEn:"Subscribe Now",
+    /* 27 */ rating:"",                        /* 28 */ reviewCount:"",
+    /* 29 */ commission:50,
+    /* 30 */ schemaType:"SoftwareApplication" }
+];
+
+/* ============================================================
+   ❓ 5) الأسئلة الشائعة (تُعرض وتُبنى منها بيانات FAQPage)
+      FAQ — rendered on the page and emitted as FAQPage schema
+   ============================================================ */
+var FAQS = [
+  {q:"كيف أحصل على المنتج بعد الشراء؟",
+   a:"اضغط «اشترِ الآن» وأكمل الدفع الآمن على منصة Whop، ثم يصلك الوصول أو التحميل أونلاين مباشرة بعد إتمام العملية.",
+   qEn:"How do I receive my product after purchase?",
+   aEn:"Press “Buy Now”, complete the secure checkout on Whop, and your access or download is delivered online right after payment."},
+  {q:"أين تتم عملية الدفع؟",
+   a:"كل عمليات الدفع تتم على منصة Whop عبر صفحة المنتج نفسها، ولا نطلب أي بيانات دفع على هذا الموقع.",
+   qEn:"Where does the payment happen?",
+   aEn:"Every payment is completed on Whop through the product's own page. This site never asks for your payment details."},
+  {q:"كيف يعمل اشتراك ai.hodhod.academy الشهري؟",
+   a:"هو اشتراك بقيمة 13 دولاراً شهرياً يُجدَّد تلقائياً، وتدير اشتراكك أو تلغيه من حسابك على Whop.",
+   qEn:"How does the monthly ai.hodhod.academy subscription work?",
+   aEn:"It is a $13 monthly subscription that renews automatically; you manage or cancel it from your Whop account."},
+  {q:"كيف أحفظ منتجاً للعودة إليه لاحقاً؟",
+   a:"اضغط أيقونة القلب على أي بطاقة منتج. تبقى المحفوظات في متصفحك وتظهر في لوحة «المحفوظات» أعلى الصفحة.",
+   qEn:"How do I save a product for later?",
+   aEn:"Tap the heart on any product card. Saved items stay in your browser and appear in the Saved panel at the top of the page."},
+  {q:"كيف أنضم إلى شركاء هدهد؟",
+   a:"افتح صفحة شركاء هدهد، وأنشئ حسابك على Whop ببريدك الإلكتروني، ثم انسخ رابط الإحالة الخاص بك. عمولتك ثابتة 50% من كل عملية بيع، وللتحديثات انضم إلى قناة الشركاء على تيليغرام.",
+   qEn:"How do I join Hodhod Partners?",
+   aEn:"Open the Hodhod Partners page, create your Whop account with your email, then copy your own referral link. Your commission is a flat 50% of every sale, and you can join the partners channel on Telegram for updates."},
+  {q:"هل أستطيع السؤال قبل الشراء؟",
+   a:"نعم. راسلنا على البريد الإلكتروني info@hodhod.academy وسنساعدك في اختيار المنتج المناسب.",
+   qEn:"Can I ask a question before buying?",
+   aEn:"Yes. Email us at info@hodhod.academy and we will help you choose the right product."}
+];
+
+/* ============================================================
+   🌐 6) نصوص الواجهة  ·  All interface strings (ar = default)
+   ============================================================ */
+var TXT = {
+  ar:{
+    ab1:"تسليم رقمي فوري", ab2:"دفع آمن عبر Whop", ab3:'عمولة شركاء هدهد <b class="ltr">50%</b>',
+    nav_products:"المنتجات الرقمية", nav_affiliate:"شركاء هدهد", nav_process:"آلية العمل",
+    nav_faq:"الأسئلة الشائعة", nav_contact:"تواصل معنا", nav_saved:"المحفوظات",
+    aria_menu:"القائمة", aria_m_close:"إغلاق التفاصيل", aria_dw_close:"إغلاق المحفوظات",
+    hero_pill:"منتجات رقمية بوصول فوري",
+    hero_h1:'أدوات وكتب واشتراكات رقمية <span class="gt">تصلك في دقائق</span>',
+    hero_lead:'ادفع بأمان على منصة Whop واحصل على منتجك أونلاين مباشرة — بلا شحن ولا انتظار. ولديك أيضاً «شركاء هدهد»: عمولة ثابتة <span class="ltr">50%</span> على كل عملية بيع تتم عبر رابطك.',
+    hero_b1:"تصفح المنتجات", hero_b2:"انضم إلى شركاء هدهد",
+    st1:"منتجات رقمية", st2v:"فوري", st2:"تسليم أونلاين", st3:"عمولة الشركاء",
+    pop_title:"منتجاتنا الآن", pop_all:"عرض الكل",
+    pr_kick:"المنتجات الرقمية", pr_title:"أدوات وكتب واشتراكات جاهزة خلال دقائق",
+    pr_text:"يصلك كل منتج أونلاين مباشرة بعد إتمام الدفع على Whop. اضغط على البطاقة لعرض التفاصيل، أو على أيقونة القلب لحفظ المنتج والعودة إليه لاحقاً.",
+    f_all:"الكل", f_tool:"أدوات", f_book:"كتب", f_sub:"اشتراكات",
+    af_kick:"شركاء هدهد", af_pct_note:"عمولة ثابتة", af_title:"الحساب والرابط ملكك أنت — على Whop",
+    af_text:'الترويج يتم بالكامل عبر حسابك أنت على منصة <span class="ltr">whop.com</span>: تسجّل الدخول ببريدك الإلكتروني، وتنسخ رابط الإحالة الخاص بك لأي منتج، وتحصل على <span class="ltr">50%</span> من كل عملية بيع تتم عبره. الحساب والرابط ولوحة الأرباح كلها في Whop باسمك، ونحن لا نمرّ في الوسط ولا نطلب منك أي بيانات دفع.',
+    af_comm_all:'عمولة <span class="ltr">{c}%</span> ثابتة على كل منتجات المتجر، تُحتسب لك من Whop عند إتمام كل عملية شراء عبر رابطك.',
+    af_comm_mixed:'العمولة حسب المنتج: {list}',
+    af_page:"الصفحة الكاملة لشركاء هدهد",
+    af_whop:"انضم عبر Whop", af_tg:"قناة الشركاء على تيليغرام", af_mail:"اسألنا بالبريد الإلكتروني",
+    af_steps_kick:"دليل عملي", af_steps_title:"أربع خطوات وتبدأ الترويج",
+    af_steps_text:"لا تحتاج إلى خبرة تقنية: حساب على Whop، رابط تنسخه، ومكان تنشر فيه.",
+    af_faq_kick:"أسئلة المسوّقين", af_faq_title:"ما يريد المسوّق معرفته قبل أن يبدأ",
+    hw_kick:"آلية العمل", hw_title:"من الاختيار إلى التسليم في أربع خطوات",
+    h1t:"اختر منتجك", h1d:"تصفح المتجر واضغط على أي بطاقة لعرض التفاصيل والمزايا والسعر.",
+    h2t:"ادفع بأمان", h2d:"تتم عملية الدفع كاملة على منصة Whop عبر صفحة المنتج.",
+    h3t:"استلم الوصول فوراً", h3d:"يصلك المنتج أو التفعيل أونلاين مباشرة بعد إتمام الدفع.",
+    h4t:"دعم مستمر", h4d:"لأي سؤال بعد الشراء راسلنا على البريد وسنساعدك في أقرب وقت.",
+    fq_kick:"الأسئلة الشائعة", fq_title:"أسئلة متكررة",
+    ct_kick:"تواصل معنا", ct_title:"قنوات التواصل الرسمية: البريد وتيليغرام",
+    ct_text:"لأي سؤال عن منتج أو طلب أو الانضمام إلى شركاء هدهد، راسلنا على البريد التالي أو عبر قناتنا الرسمية على تيليغرام وسنرد عليك في أقرب وقت.",
+    ct_tg:"تيليغرام", affBadge:"أفلييت · عمولة {c}%",
+    ct_mail_lbl:"البريد الإلكتروني", ct_mail:"أرسل رسالة", ct_copy:"نسخ البريد", ct_copied:"تم النسخ ✓",
+    ft_about:"متجر منتجات رقمية بوصول فوري: أدوات وكتب واشتراكات، تُسلَّم أونلاين مباشرة بعد الدفع الآمن على Whop.",
+    ft_shop:"المتجر", ft_all:"كل المنتجات", ft_tools:"أدوات", ft_books:"كتب", ft_subs:"اشتراكات",
+    ft_aff:"شركاء هدهد", ft_aff_program:"برنامج شركاء هدهد", ft_aff_commission:'عمولة <span class="ltr">50%</span>', ft_aff_guide:"دليل سريع في هذه الصفحة", ft_aff_tg:"قناة تيليغرام",
+    ft_contact:"التواصل", ft_academy:"أكاديمية هدهد",
+    ft_copy:"هدهد ديجيتال. جميع الحقوق محفوظة.", ft_whop:"دفع آمن عبر Whop.",
+    dw_title:"المحفوظات", dw_note:"تُحفظ المنتجات في هذا المتصفح فقط، فتبقى موجودة في زيارتك القادمة.",
+    dw_browse:"تصفح كل المنتجات", m_ask:"اسأل عن هذا المنتج بالبريد",
+    pageTitle:"هدهد ديجيتال — منتجات رقمية بوصول فوري",
+    /* dynamic card/modal strings */
+    tool:"أداة", book:"كتاب", subscription:"اشتراك",
+    instant:"وصول فوري", monthly:"شهرياً", perMonth:"/ شهرياً", free:"مجاني",
+    details:"التفاصيل", buy:"اشترِ الآن", subscribe:"اشترك الآن",
+    reviewsWord:"تقييم", reviewWord:"تقييم", starsAria:"{r} من 5 نجوم",
+    cardAria:"{name} — عرض التفاصيل",
+    noProducts:"لا توجد منتجات في هذا التصنيف بعد.",
+    emptyTitle:"لم تحفظ أي منتج بعد", emptyText:"اضغط أيقونة القلب على أي منتج لحفظه هنا والعودة إليه لاحقاً.",
+    savedAria:"المحفوظات ({n})", savedAriaNone:"المحفوظات (لا يوجد بعد)",
+    saveTitle:"احفظ لوقت لاحق", savedTitle:"محفوظ",
+    wishSave:"حفظ {name}", wishRemove:"إزالة {name} من المحفوظات",
+    langBtnAria:"التبديل إلى الإنجليزية", copyAria:"نسخ البريد الإلكتروني"
+  },
+  en:{
+    ab1:"Instant digital delivery", ab2:"Secure checkout on Whop", ab3:'<b class="ltr">50%</b> Hodhod Partners commission',
+    nav_products:"Digital Products", nav_affiliate:"Hodhod Partners", nav_process:"How It Works",
+    nav_faq:"FAQ", nav_contact:"Contact", nav_saved:"Saved",
+    aria_menu:"Menu", aria_m_close:"Close details", aria_dw_close:"Close saved items",
+    hero_pill:"Instant-access digital products",
+    hero_h1:'Digital tools, books and subscriptions <span class="gt">delivered in minutes</span>',
+    hero_lead:'Check out securely on Whop and get your product online right away — no shipping, no waiting. There is also Hodhod Partners: a flat <span class="ltr">50%</span> commission on every sale made through your own link.',
+    hero_b1:"Browse Products", hero_b2:"Join Hodhod Partners",
+    st1:"Digital products", st2v:"Instant", st2:"Online delivery", st3:"Partner commission",
+    pop_title:"Our products", pop_all:"View all",
+    pr_kick:"Digital Products", pr_title:"Tools, books and subscriptions, ready in minutes",
+    pr_text:"Every product is delivered online right after checkout on Whop. Tap a card for the details, or tap the heart to save it for later.",
+    f_all:"All", f_tool:"Tools", f_book:"Books", f_sub:"Subscriptions",
+    af_kick:"Hodhod Partners", af_pct_note:"flat commission", af_title:"The account and the link are yours — on Whop",
+    af_text:'Promotion happens entirely through your own account on <span class="ltr">whop.com</span>: sign in with your email, copy your own referral link for any product, and earn <span class="ltr">50%</span> of every sale made through it. The account, the link and the earnings dashboard are all in your name on Whop — we never sit in the middle and never ask you for payment details.',
+    af_comm_all:'A flat <span class="ltr">{c}%</span> commission on every product in the store, credited to you by Whop for each completed purchase through your link.',
+    af_comm_mixed:'Commission per product: {list}',
+    af_page:"View the full Partners page",
+    af_whop:"Join on Whop", af_tg:"Partners channel on Telegram", af_mail:"Ask us by email",
+    af_steps_kick:"Practical guide", af_steps_title:"Four steps and you are promoting",
+    af_steps_text:"No technical skills needed: a Whop account, a link you copy, and a place to publish it.",
+    af_faq_kick:"Partner questions", af_faq_title:"What a promoter wants to know before starting",
+    hw_kick:"How It Works", hw_title:"From choosing to delivery in four steps",
+    h1t:"Choose your product", h1d:"Browse the store and tap any card to see its details, features and price.",
+    h2t:"Pay securely", h2d:"Checkout happens entirely on Whop, on the product's own page.",
+    h3t:"Get instant access", h3d:"Your product or activation is delivered online right after payment.",
+    h4t:"Ongoing support", h4d:"For any question after purchase, email us and we will help you shortly.",
+    fq_kick:"FAQ", fq_title:"Common questions",
+    ct_kick:"Contact", ct_title:"Official contact channels: email and Telegram",
+    ct_text:"For any question about a product, an order or joining Hodhod Partners, email us or message our official Telegram channel and we will reply shortly.",
+    ct_tg:"Telegram", affBadge:"Affiliate · {c}% commission",
+    ct_mail_lbl:"Email", ct_mail:"Send a message", ct_copy:"Copy email", ct_copied:"Copied ✓",
+    ft_about:"A digital product store with instant access: tools, books and subscriptions, delivered online right after secure checkout on Whop.",
+    ft_shop:"Shop", ft_all:"All products", ft_tools:"Tools", ft_books:"Books", ft_subs:"Subscriptions",
+    ft_aff:"Hodhod Partners", ft_aff_program:"Hodhod Partners program", ft_aff_commission:'<span class="ltr">50%</span> commission', ft_aff_guide:"Quick guide on this page", ft_aff_tg:"Telegram channel",
+    ft_contact:"Contact", ft_academy:"Hodhod Academy",
+    ft_copy:"Hodhod Digital. All rights reserved.", ft_whop:"Secure checkout powered by Whop.",
+    dw_title:"Saved items", dw_note:"Saved items are stored in this browser only, so they stay here on your next visit.",
+    dw_browse:"Browse all products", m_ask:"Ask about this product by email",
+    pageTitle:"Hodhod Digital — Instant-Access Digital Products",
+    tool:"Tool", book:"Book", subscription:"Subscription",
+    instant:"Instant access", monthly:"monthly", perMonth:"/mo", free:"Free",
+    details:"Details", buy:"Buy Now", subscribe:"Subscribe Now",
+    reviewsWord:"reviews", reviewWord:"review", starsAria:"{r} out of 5 stars",
+    cardAria:"{name} — view details",
+    noProducts:"No products in this category yet.",
+    emptyTitle:"No saved items yet", emptyText:"Tap the heart on any product to keep it here for later.",
+    savedAria:"Saved items ({n})", savedAriaNone:"Saved items (none yet)",
+    saveTitle:"Save for later", savedTitle:"Saved",
+    wishSave:"Save {name}", wishRemove:"Remove {name} from saved",
+    langBtnAria:"Switch to Arabic", copyAria:"Copy email address"
+  }
+};
+
+/* ============================================================
+   ⚙️ 7) المنطق  ·  Logic
+   ============================================================ */
+var SAVE_KEY = "hd-saved-v2";   /* مفتاح المحفوظات (v2 لأن المعرفات صارت SKU) */
+var LANG_KEY = "hd-lang-v2";    /* مفتاح اللغة (الافتراضي الآن: العربية) */
+var TYPE_KEY = {tool:"tool", book:"book", subscription:"subscription"};
+var lang = "ar", filter = "all", io = null, lastFocus = null, currentId = null;
+var saved = [];
+
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function t(k){var d=TXT[lang]||TXT.ar; return d[k]!==undefined ? d[k] : (TXT.ar[k]!==undefined?TXT.ar[k]:"")}
+function tpl(str,map){return String(str).replace(/\{(\w+)\}/g,function(_,k){return map[k]!==undefined?map[k]:""})}
+function has(s){return !(s===undefined||s===null||s==="")}
+function byId(id){for(var i=0;i<PRODUCTS.length;i++){if(PRODUCTS[i].id===id)return PRODUCTS[i]}return null}
+function live(){return PRODUCTS.filter(function(p){return (p.status||"active")!=="hidden"})
+                            .slice().sort(function(a,b){return (a.order||0)-(b.order||0)})}
+function L(p,k){
+  var v = (lang==="en") ? p[k+"En"] : p[k];
+  if(!has(v) || v==="") v = (lang==="en") ? p[k] : p[k+"En"];
+  return has(v) ? v : "";
+}
+/* التقييم يظهر فقط إذا امتلأ العمودان معاً */
+function hasRating(p){return has(p.rating) && has(p.reviewCount) && Number(p.rating)>0 && Number(p.reviewCount)>0}
+function cur(p){return (p.currency||"USD")==="USD" ? "$" : (p.currency||"USD")+" "}
+function priceOf(p){
+  if(!has(p.price) || p.price==="") return t("free");
+  return cur(p) + Number(p.price);
+}
+function periodOf(p){return p.period==="month" ? t("perMonth") : ""}
+function ctaOf(p){
+  var c = L(p,"cta");
+  if(c) return c;
+  if(p.type==="subscription") return t("subscribe");
+  return has(p.price) && p.price!=="" ? t("buy") : t("details");
+}
+function typeLabel(p){return t(TYPE_KEY[p.type]||"tool")}
+/* السعر + مدة الاشتراك، مع عزل الأرقام LTR داخل النص العربي */
+function priceHtml(p){
+  var priced = has(p.price) && p.price !== "";
+  var out = priced ? '<span class="ltr">'+esc(priceOf(p))+'</span>' : esc(priceOf(p));
+  if(periodOf(p)) out += '<span class="per">'+esc(periodOf(p))+'</span>';
+  return out;
+}
+
+/* ---- الصور والبديل البصري  ·  images + elegant placeholder ---- */
+window.hdImgFail = function(el){
+  if(!el) return;
+  var fb = (el.getAttribute("data-fb")||"").split("|").filter(Boolean);
+  if(fb.length){                       /* جرّب البديل التالي (R2 ← محلي) قبل إظهار الأيقونة */
+    var next = fb.shift();
+    el.setAttribute("data-fb", fb.join("|"));
+    el.src = next;
+    return;
+  }
+  if(el.parentNode) el.parentNode.classList.add("img-bad");
+};
+function fbAttr(p){
+  return (p.imageFb && p.imageFb.length) ? ' data-fb="'+esc(p.imageFb.join("|"))+'"' : '';
+}
+
+function phInner(p){
+  return '<span class="ph-ic" aria-hidden="true">'+esc(p.ic||"📦")+'</span>'
+       + '<span class="ph-tx">'+esc(L(p,"name"))+'</span>';
+}
+function figure(p, cls){
+  var ph = '<span class="ph" aria-hidden="true">'+phInner(p)+'</span>';
+  if(!p.image) return '<span class="pimg no-img'+(cls?" "+cls:"")+'">'+ph+'</span>';
+  return '<span class="pimg'+(cls?" "+cls:"")+'">'
+       + '<img src="'+esc(p.image)+'"'+fbAttr(p)+' alt="'+esc(L(p,"imageAlt")||L(p,"name"))+'" loading="lazy" decoding="async" onerror="hdImgFail(this)">'
+       + ph + '</span>';
+}
+function thumb(p){
+  var ph = '<span class="ph" aria-hidden="true"><span class="ph-ic">'+esc(p.ic||"📦")+'</span></span>';
+  return '<span class="thumb">'
+       + (p.image ? '<img src="'+esc(p.image)+'"'+fbAttr(p)+' alt="" loading="lazy" decoding="async" onerror="hdImgFail(this)">' : '')
+       + ph + '</span>';
+}
+
+/* ---- النجوم  ·  star rating (تُخفى تلقائياً إذا فرغ العمودان) ---- */
+function stars(r){
+  var pct = Math.max(0, Math.min(100, (Number(r)||0)/5*100));
+  return '<span class="stars" role="img" aria-label="'+esc(tpl(t("starsAria"),{r:(Number(r)||0).toFixed(1)}))+'">'
+    + '<span aria-hidden="true">★★★★★</span>'
+    + '<span class="s-fg" aria-hidden="true" style="width:'+pct.toFixed(1)+'%">★★★★★</span></span>';
+}
+function rateHtml(p){
+  if(!hasRating(p)) return "";
+  var n = Number(p.reviewCount)||0;
+  return stars(p.rating) + '<b>'+Number(p.rating).toFixed(1)+'</b>'
+    + '<span>('+n+' '+(n===1?t("reviewWord"):t("reviewsWord"))+')</span>';
+}
+
+/* ---- wishlist / المحفوظات ---- */
+function isSaved(id){return saved.indexOf(id) > -1}
+function loadSaved(){
+  try{
+    var raw = localStorage.getItem(SAVE_KEY);
+    var arr = raw ? JSON.parse(raw) : [];
+    saved = (Object.prototype.toString.call(arr)==="[object Array]" ? arr : []).filter(function(id){return !!byId(id)});
+  }catch(e){ saved = []; }
+}
+function persist(){ try{ localStorage.setItem(SAVE_KEY, JSON.stringify(saved)) }catch(e){} }
+function toggleSaved(id){
+  if(!byId(id)) return;
+  if(isSaved(id)) saved = saved.filter(function(x){return x!==id});
+  else saved.push(id);
+  persist(); syncSaved();
+}
+function syncSaved(){
+  var n = saved.length, b = $("savedBtn");
+  b.classList.toggle("has", n>0);
+  $("savedCount").textContent = n;
+  $("drawerCount").textContent = n;
+  b.setAttribute("aria-label", n>0 ? tpl(t("savedAria"),{n:n}) : t("savedAriaNone"));
+  [].forEach.call(document.querySelectorAll("[data-wish]"), function(el){
+    var id = el.getAttribute("data-wish"), on = isSaved(id), p = byId(id), nm = p ? L(p,"name") : "";
+    el.classList.toggle("on", on);
+    el.setAttribute("aria-pressed", on ? "true" : "false");
+    el.setAttribute("aria-label", on ? tpl(t("wishRemove"),{name:nm}) : tpl(t("wishSave"),{name:nm}));
+    el.setAttribute("title", on ? t("savedTitle") : t("saveTitle"));
+  });
+  if($("drawer").classList.contains("open")) renderDrawer();
+}
+
+/* ---- rendering / العرض ---- */
+function heartSvg(){
+  return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5l-1.3-1.2C6 15.2 3 12.5 3 9.2 3 6.6 5 4.6 7.6 4.6c1.5 0 2.9.7 3.7 1.8l.7.9.7-.9c.8-1.1 2.2-1.8 3.7-1.8C19 4.6 21 6.6 21 9.2c0 3.3-3 6-7.7 10.1L12 20.5z"/></svg>';
+}
+function affBadgeText(p){
+  return tpl(t("affBadge"), {c: has(p.commission) ? Number(p.commission) : AFFILIATE.commission});
+}
+function badgesHtml(p, inModal){
+  var b = '<span class="badges">';
+  if(inModal && p.affiliate) b += '<span class="tag aff">'+esc(affBadgeText(p))+'</span>';
+  if(p.badge) b += '<span class="tag">'+esc(p.badge)+'</span>';
+  b += '<span class="tag">'+esc(typeLabel(p))+'</span>'
+     + '<span class="tag t2">'+esc(has(p.price)&&p.price!=="" ? t("instant") : t("free"))+'</span>'
+     + '<span class="tag sku">'+esc(p.id)+'</span>'
+     + '</span>';
+  return b;
+}
+function productCard(p){
+  var name = L(p,"name");
+  var rate = rateHtml(p);
+  return '<article class="pc rv" data-p="'+esc(p.id)+'" tabindex="0" role="button" aria-label="'+esc(tpl(t("cardAria"),{name:name}))+'">'
+    + '<button type="button" class="wish" data-wish="'+esc(p.id)+'" aria-pressed="false" aria-label="'+esc(tpl(t("wishSave"),{name:name}))+'">'+heartSvg()+'</button>'
+    + (p.affiliate ? '<span class="aff-badge">'+esc(affBadgeText(p))+'</span>' : '')
+    + figure(p)
+    + '<div class="pc-body">'
+      + '<h3 class="'+(lang==="en"?"en-font":"")+'">'+esc(name)+'</h3>'
+      + (L(p,"tagline") ? '<p class="pc-tag">'+esc(L(p,"tagline"))+'</p>' : '')
+      + (rate ? '<div class="rate">'+rate+'</div>' : '')
+      + '<p class="pc-desc">'+esc(L(p,"desc"))+'</p>'
+      + '<div class="pc-foot">'
+        + '<div class="prow">'
+          + '<span class="price'+((has(p.price)&&p.price!=="")?"":" free")+'">'+priceHtml(p)+'</span>'
+          + '<span class="pnote">'+esc(L(p,"priceNote"))+'</span>'
+        + '</div>'
+        + badgesHtml(p)
+        + '<div class="pc-acts">'
+          + '<button type="button" class="btn btn-ghost sm" data-details="'+esc(p.id)+'">'+esc(t("details"))+'</button>'
+          + '<a class="btn btn-pri sm" href="'+esc(p.url)+'" target="_blank" rel="noopener">'+esc(ctaOf(p))+'</a>'
+        + '</div>'
+      + '</div>'
+    + '</div></article>';
+}
+function renderProducts(){
+  var h = "";
+  live().forEach(function(p){
+    if(filter !== "all" && p.type !== filter) return;
+    h += productCard(p);
+  });
+  $("pgrid").innerHTML = h || '<p style="color:var(--mut)">'+esc(t("noProducts"))+'</p>';
+  $("stProdCount").textContent = live().length;
+  syncSaved();
+  observeReveals();
+}
+function renderHero(){
+  var h = "", list = live().filter(function(p){return p.featured}).slice(0,4);
+  if(!list.length) list = live().slice(0,4);
+  list.forEach(function(p){
+    h += '<div class="hrow" data-quick="'+esc(p.id)+'" tabindex="0" role="button" aria-label="'+esc(tpl(t("cardAria"),{name:L(p,"name")}))+'">'
+      + thumb(p)
+      + '<span style="min-width:0;flex:1"><span class="hn'+(lang==="en"?" en-font":"")+'">'+esc(L(p,"name"))+'</span>'
+      + '<span class="hs">'+esc(typeLabel(p))+'</span></span>'
+      + '<span class="hp">'+priceHtml(p)+'</span></div>';
+  });
+  $("heroList").innerHTML = h;
+}
+/* أسماء المنتجات كما تُبحث في Whop — تُحقن داخل دليل الشركاء */
+function afProductsList(){
+  return live().map(function(p){
+    return '<b class="ltr">'+esc(p.nameEn || L(p,"name"))+'</b>';
+  }).join('<span class="dot-sep" aria-hidden="true"> · </span>');
+}
+function stripTags(s){return String(s).replace(/<[^>]*>/g,"")}
+/* العمود 29 (commission) في سطر واحد واضح بدل بطاقات مزدحمة */
+function commissionNote(){
+  var ps = live(), uniq = [];
+  ps.forEach(function(p){
+    var c = has(p.commission) ? Number(p.commission) : AFFILIATE.commission;
+    if(uniq.indexOf(c) < 0) uniq.push(c);
+  });
+  if(uniq.length === 1) return tpl(t("af_comm_all"), {c:uniq[0]});
+  var list = ps.map(function(p){
+    return '<b class="ltr">'+esc(p.nameEn || L(p,"name"))+'</b> <span class="ltr">'
+         + (has(p.commission) ? Number(p.commission) : AFFILIATE.commission) + '%</span>';
+  }).join(" · ");
+  return tpl(t("af_comm_mixed"), {list:list});
+}
+function renderAffiliate(){
+  $("afPct").textContent = AFFILIATE.commission + "%";
+  $("afPage").href = AFFILIATE.page;        /* زر «الصفحة الكاملة لشركاء هدهد» */
+  $("navAff").href = AFFILIATE.page;        /* عنصر القائمة */
+  $("ftAffProgram").href = AFFILIATE.page;  /* روابط التذييل */
+  $("ftAffComm").href = AFFILIATE.page;
+  $("whopBtn").href = AFFILIATE.whop;
+  $("tgBtn").href = AFFILIATE.telegram;
+  $("ftTg").href = AFFILIATE.telegram;
+  $("afMail").href = "mailto:" + AFFILIATE.email
+    + "?subject=" + encodeURIComponent(lang==="ar" ? "استفسار عن شركاء هدهد" : "Hodhod Partners question");
+  $("afNote").innerHTML = commissionNote();
+  var prods = afProductsList(), h = "", n = 1;
+  AF_STEPS.forEach(function(s){
+    h += '<li class="step rv"><span class="sn">'+(n++)+'</span>'
+       + '<h3>'+tpl(lang==="en" ? (s.tEn||s.t) : s.t, {products:prods})+'</h3>'
+       + '<p>'+tpl(lang==="en" ? (s.dEn||s.d) : s.d, {products:prods})+'</p></li>';
+  });
+  $("afSteps").innerHTML = h;
+  observeReveals();
+}
+/* أسئلة الشركاء — تُعرض وتُبنى منها بيانات FAQPage */
+function renderAffiliateFaq(){
+  var prods = afProductsList(), h = "", out = [];
+  AF_FAQS.forEach(function(f){
+    var q = tpl(lang==="en" ? (f.qEn||f.q) : f.q, {products:prods});
+    var a = tpl(lang==="en" ? (f.aEn||f.a) : f.a, {products:prods});
+    h += '<details><summary>'+q+'</summary><p>'+a+'</p></details>';
+    out.push({"@type":"Question","name":stripTags(q),"acceptedAnswer":{"@type":"Answer","text":stripTags(a)}});
+  });
+  $("afFaqList").innerHTML = h;
+  observeReveals();
+  return out;
+}
+function renderFaq(){
+  var h = "", faq = [];
+  FAQS.forEach(function(f){
+    var q = lang==="en" ? (f.qEn||f.q) : f.q;
+    var a = lang==="en" ? (f.aEn||f.a) : f.a;
+    h += '<details><summary>'+esc(q)+'</summary><p>'+esc(a)+'</p></details>';
+    faq.push({"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}});
+  });
+  $("faqList").innerHTML = h;
+  return faq;
+}
+function renderDrawer(){
+  var box = $("drawerList");
+  if(!saved.length){
+    box.innerHTML = '<div class="dempty">'
+      + '<span class="big-heart" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20.5l-1.3-1.2C6 15.2 3 12.5 3 9.2 3 6.6 5 4.6 7.6 4.6c1.5 0 2.9.7 3.7 1.8l.7.9.7-.9c.8-1.1 2.2-1.8 3.7-1.8C19 4.6 21 6.6 21 9.2c0 3.3-3 6-7.7 10.1L12 20.5z"/></svg></span>'
+      + '<strong>'+esc(t("emptyTitle"))+'</strong><p>'+esc(t("emptyText"))+'</p></div>';
+    box.style.justifyContent = "center";
+    return;
+  }
+  box.style.justifyContent = "flex-start";
+  var h = "";
+  saved.forEach(function(id){
+    var p = byId(id); if(!p) return;
+    h += '<div class="ditem">'
+      + thumb(p)
+      + '<span class="dinfo"><strong class="'+(lang==="en"?"en-font":"")+'">'+esc(L(p,"name"))+'</strong>'
+      + '<span><span class="ltr">'+esc(priceOf(p))+'</span> · '+esc(typeLabel(p))+'</span></span>'
+      + '<span class="dacts">'
+        + '<a class="btn btn-pri xs" href="'+esc(p.url)+'" target="_blank" rel="noopener">'+esc(ctaOf(p))+'</a>'
+        + '<button type="button" class="drem" data-rem="'+esc(p.id)+'" aria-label="'+esc(tpl(t("wishRemove"),{name:L(p,"name")}))+'">✕</button>'
+      + '</span></div>';
+  });
+  box.innerHTML = h;
+}
+
+/* ---- modal / نافذة التفاصيل ---- */
+function openModal(id){
+  var p = byId(id); if(!p) return;
+  currentId = id;
+  $("mimgWrap").innerHTML = figure(p);
+  $("mtitle").textContent = L(p,"name");
+  $("mtitle").className = lang==="en" ? "en-font" : "";
+  $("mmeta").innerHTML = badgesHtml(p, true);
+  var rate = rateHtml(p);
+  $("mrate").innerHTML = rate;
+  $("mrate").style.display = rate ? "flex" : "none";
+  $("mdesc").textContent = L(p,"desc");
+  var f = L(p,"features") || [];
+  if(typeof f === "string") f = [];
+  $("mfeat").innerHTML = f.map(function(x){return '<li>'+esc(x)+'</li>'}).join("");
+  $("mfeat").style.display = f.length ? "grid" : "none";
+  $("mprice").innerHTML = priceHtml(p);
+  $("mprice").className = "price" + ((has(p.price)&&p.price!=="") ? "" : " free");
+  $("mnote").textContent = L(p,"priceNote");
+  var bu = $("mbuybtn");
+  bu.href = p.url; bu.textContent = ctaOf(p);
+  $("maskbtn").href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(
+      (lang==="ar" ? "سؤال عن منتج: " : "Question about: ") + L(p,"name") + " (" + p.id + ")");
+  $("mwish").setAttribute("data-wish", id);
+  lockScroll(true);
+  $("mb").classList.add("open"); $("mb").setAttribute("aria-hidden","false");
+  syncSaved();
+  $("mx").focus();
+}
+function closeModal(){
+  if(!$("mb").classList.contains("open")) return;
+  $("mb").classList.remove("open"); $("mb").setAttribute("aria-hidden","true");
+  currentId = null;
+  lockScroll(false);
+}
+/* تفريغ النافذة المغلقة حتى لا تبقى فيها نصوص باللغة السابقة */
+function clearModal(){
+  ["mimgWrap","mtitle","mmeta","mrate","mdesc","mfeat","mprice","mnote"].forEach(function(id){ $(id).innerHTML = "" });
+  var bu = $("mbuybtn");
+  bu.textContent = t("buy");        /* نص الزر يعتمد على المنتج، فلا يُترجم عبر data-i18n */
+  bu.setAttribute("href", "#");
+}
+
+/* ---- drawer / لوحة المحفوظات ---- */
+function openDrawer(){
+  lastFocus = document.activeElement;
+  renderDrawer();
+  $("drawer").classList.add("open"); $("drawer").setAttribute("aria-hidden","false");
+  $("scrim").classList.add("open");
+  lockScroll(true);
+  $("drawerClose").focus();
+}
+function closeDrawer(){
+  if(!$("drawer").classList.contains("open")) return;
+  $("drawer").classList.remove("open"); $("drawer").setAttribute("aria-hidden","true");
+  $("scrim").classList.remove("open");
+  lockScroll(false);
+  if(lastFocus && lastFocus.focus) lastFocus.focus();
+}
+function lockScroll(on){
+  var keep = on || $("mb").classList.contains("open") || $("drawer").classList.contains("open");
+  document.body.style.overflow = keep ? "hidden" : "";
+}
+
+/* ---- Schema (يُبنى من الجدول، و AggregateRating فقط عند امتلاء العمودين) ---- */
+function buildSchema(faq){
+  var items = live().map(function(p,i){
+    var types = [p.schemaType||"Product"];
+    if(types[0] !== "Product") types.push("Product");
+    var o = {
+      "@type": types.length>1 ? types : types[0],
+      "name": L(p,"name"),
+      "description": L(p,"desc"),
+      "sku": p.id,
+      "url": p.url
+    };
+    if(p.image) o.image = p.image;
+    var offer = {
+      "@type":"Offer",
+      "url": p.url,
+      "priceCurrency": p.currency || "USD",
+      "availability":"https://schema.org/InStock"
+    };
+    if(has(p.price) && p.price!=="" && Number(p.price)>0){
+      offer.price = Number(p.price);
+      if(p.period === "month"){
+        offer.priceSpecification = {
+          "@type":"UnitPriceSpecification",
+          "price": Number(p.price),
+          "priceCurrency": p.currency || "USD",
+          "unitText": "MONTH"
+        };
+      }
+    }
+    o.offers = offer;
+    if(hasRating(p)){
+      o.aggregateRating = {
+        "@type":"AggregateRating",
+        "ratingValue": Number(p.rating),
+        "reviewCount": Number(p.reviewCount),
+        "bestRating": 5,
+        "worstRating": 1
+      };
+    }
+    return {"@type":"ListItem","position":i+1,"item":o};
+  });
+  var graph = [{
+    "@type":"ItemList",
+    "name": lang==="ar" ? "منتجات هدهد ديجيتال" : "Hodhod Digital products",
+    "itemListElement": items
+  }];
+  if(faq && faq.length){
+    graph.push({"@type":"FAQPage","mainEntity":faq});
+  }
+  return {"@context":"https://schema.org","@graph":graph};
+}
+function renderSchema(){
+  var faq = renderFaq().concat(renderAffiliateFaq());
+  var old = $("dynSchema");
+  if(old) old.parentNode.removeChild(old);
+  var s = document.createElement("script");
+  s.type = "application/ld+json";
+  s.id = "dynSchema";
+  s.textContent = JSON.stringify(buildSchema(faq));
+  document.head.appendChild(s);
+}
+
+/* ---- language / اللغة ---- */
+function applyLang(l){
+  lang = (l === "en") ? "en" : "ar";
+  var d = document.documentElement;
+  d.lang = lang;
+  d.dir = lang === "ar" ? "rtl" : "ltr";
+  [].forEach.call(document.querySelectorAll("[data-i18n]"), function(el){
+    var k = el.getAttribute("data-i18n"), v = (TXT[lang]||{})[k];
+    if(v !== undefined) el.innerHTML = v;
+  });
+  [].forEach.call(document.querySelectorAll("[data-i18n-aria]"), function(el){
+    var k = el.getAttribute("data-i18n-aria"), v = (TXT[lang]||{})[k];
+    if(v !== undefined) el.setAttribute("aria-label", v);
+  });
+  var lb = $("langBtn");
+  lb.textContent = lang === "ar" ? "EN" : "العربية";
+  lb.setAttribute("aria-label", t("langBtnAria"));
+  $("navMenu").setAttribute("aria-label", lang==="ar" ? "القائمة الرئيسية" : "Main");
+  document.title = t("pageTitle");
+  applyContact();
+  renderAffiliate();
+  renderSchema();
+  renderHero();
+  renderProducts();
+  renderDrawer();
+  syncSaved();
+  if(currentId) openModal(currentId); else clearModal();
+}
+function switchLang(){
+  var next = lang === "ar" ? "en" : "ar";
+  var d = document.documentElement;
+  d.classList.add("lang-anim");
+  setTimeout(function(){
+    applyLang(next);
+    d.classList.remove("lang-anim");
+    try{ localStorage.setItem(LANG_KEY, next) }catch(e){}
+  }, 140);
+}
+
+/* ---- البريد الإلكتروني: الروابط + موضوع الرسالة (تتحدّث مع اللغة) ---- */
+function applyContact(){
+  $("emailLink").href = "mailto:" + EMAIL;
+  $("emailLink").textContent = EMAIL;
+  $("emailBtn").href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(
+      lang==="ar" ? "استفسار من موقع هدهد ديجيتال" : "Question from the Hodhod Digital site");
+  $("footEmail").href = "mailto:" + EMAIL;
+  $("ctTg").href = LINKS.telegram;
+  $("footTg").href = LINKS.telegram;
+  $("copyBtn").setAttribute("aria-label", t("copyAria"));
+}
+
+/* ---- نسخ البريد  ·  copy email ---- */
+function copyEmail(){
+  var btn = $("copyBtn"), done = false;
+  function ok(){
+    if(done) return; done = true;
+    btn.classList.add("done");
+    btn.textContent = t("ct_copied");
+    setTimeout(function(){ btn.classList.remove("done"); btn.textContent = t("ct_copy") }, 2000);
+  }
+  function fallback(){
+    try{
+      var ta = document.createElement("textarea");
+      ta.value = EMAIL;
+      ta.setAttribute("readonly","");
+      ta.style.cssText = "position:fixed;top:0;inset-inline-start:0;opacity:0;pointer-events:none";
+      document.body.appendChild(ta);
+      ta.select();
+      var okCopy = document.execCommand("copy");
+      document.body.removeChild(ta);
+      if(okCopy) ok();
+    }catch(e){}
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(EMAIL).then(ok).catch(fallback);
+  } else fallback();
+}
+
+/* ---- reveal on scroll / ظهور تدريجي ---- */
+function observeReveals(){
+  if(!io) return;
+  [].forEach.call(document.querySelectorAll(".rv:not(.in)"), function(el){ io.observe(el) });
+}
+
+/* ============================================================
+   ⚙️ 8) التهيئة والأحداث  ·  Init & events
+   ============================================================ */
+function init(){
+  $("yr").textContent = new Date().getFullYear();
+
+  /* favicon: R2 أولاً، وإن فشل التحميل نستخدم النسخة المحلية */
+  (function(){
+    var probe = new Image();
+    probe.onerror = function(){
+      var fav = $("favicon"); if(fav) fav.href = LINKS.logoLocal;
+      var ap = document.querySelector('link[rel="apple-touch-icon"]'); if(ap) ap.href = LINKS.logoLocal;
+    };
+    probe.src = LINKS.logo;
+  })();
+
+  loadSaved();
+
+  /* العربية هي الافتراضية، ويُحترم اختيار محفوظ سابقاً */
+  var storedLang = null;
+  try{ storedLang = localStorage.getItem(LANG_KEY) }catch(e){}
+  applyLang(storedLang === "en" ? "en" : "ar");
+
+  $("langBtn").addEventListener("click", switchLang);
+  $("copyBtn").addEventListener("click", copyEmail);
+
+  var hdr = $("hdr");
+  window.addEventListener("scroll", function(){
+    hdr.classList.toggle("stuck", window.scrollY > 8);
+  }, {passive:true});
+
+  var tog = $("navToggle"), menu = $("navMenu");
+  tog.addEventListener("click", function(){
+    var open = menu.classList.toggle("open");
+    tog.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  menu.addEventListener("click", function(e){
+    if(e.target.closest("a")){ menu.classList.remove("open"); tog.setAttribute("aria-expanded","false") }
+  });
+
+  [].forEach.call(document.querySelectorAll(".fb"), function(b){
+    b.addEventListener("click", function(){
+      filter = b.getAttribute("data-f");
+      [].forEach.call(document.querySelectorAll(".fb"), function(x){
+        var on = x === b;
+        x.classList.toggle("on", on);
+        x.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      renderProducts();
+    });
+  });
+
+  [].forEach.call(document.querySelectorAll("[data-jump]"), function(a){
+    a.addEventListener("click", function(){
+      var btn = document.querySelector('.fb[data-f="'+a.getAttribute("data-jump")+'"]');
+      if(btn) btn.click();
+    });
+  });
+
+  /* القلوب (البطاقات + النافذة) */
+  document.addEventListener("click", function(e){
+    var w = e.target.closest("[data-wish]");
+    if(!w) return;
+    e.preventDefault(); e.stopPropagation();
+    toggleSaved(w.getAttribute("data-wish"));
+  });
+
+  /* البطاقة تفتح التفاصيل، وزر الشراء يذهب إلى Whop مباشرة */
+  $("pgrid").addEventListener("click", function(e){
+    if(e.target.closest("a") || e.target.closest("[data-wish]")) return;
+    var c = e.target.closest("[data-p]");
+    if(c) openModal(c.getAttribute("data-p"));
+  });
+  $("pgrid").addEventListener("keydown", function(e){
+    if(e.key !== "Enter" && e.key !== " ") return;
+    var c = e.target.closest("[data-p]");
+    if(!c || e.target.closest("a") || e.target.closest("button")) return;
+    e.preventDefault(); openModal(c.getAttribute("data-p"));
+  });
+
+  $("heroList").addEventListener("click", function(e){
+    var r = e.target.closest("[data-quick]");
+    if(r) openModal(r.getAttribute("data-quick"));
+  });
+  $("heroList").addEventListener("keydown", function(e){
+    if(e.key !== "Enter" && e.key !== " ") return;
+    var r = e.target.closest("[data-quick]");
+    if(r){ e.preventDefault(); openModal(r.getAttribute("data-quick")) }
+  });
+
+  $("savedBtn").addEventListener("click", openDrawer);
+  $("drawerClose").addEventListener("click", closeDrawer);
+  $("scrim").addEventListener("click", closeDrawer);
+  $("drawerBrowse").addEventListener("click", closeDrawer);
+  $("drawerList").addEventListener("click", function(e){
+    var r = e.target.closest("[data-rem]");
+    if(r){ toggleSaved(r.getAttribute("data-rem")); return }
+    if(e.target.closest("a") || e.target.closest("button")) return;
+    var item = e.target.closest(".ditem");
+    if(!item) return;
+    var rem = item.querySelector("[data-rem]");
+    if(!rem) return;
+    var id = rem.getAttribute("data-rem");
+    closeDrawer();
+    openModal(id);
+  });
+
+  $("mx").addEventListener("click", closeModal);
+  $("mb").addEventListener("click", function(e){ if(e.target === $("mb")) closeModal() });
+  document.addEventListener("keydown", function(e){
+    if(e.key !== "Escape") return;
+    if($("mb").classList.contains("open")){ closeModal(); return }
+    if($("drawer").classList.contains("open")) closeDrawer();
+  });
+
+  if("IntersectionObserver" in window){
+    document.documentElement.classList.add("js");
+    io = new IntersectionObserver(function(es){
+      es.forEach(function(x){
+        if(x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target) }
+      });
+    }, {threshold:.08, rootMargin:"0px 0px -40px 0px"});
+    observeReveals();
+    setTimeout(function(){
+      [].forEach.call(document.querySelectorAll(".rv"), function(el){ el.classList.add("in") });
+    }, 2500);
+  }
+}
+
+try{ init() }catch(err){
+  if(window.console) console.error(err);
+  var g = $("pgrid"); if(g) g.innerHTML = "";
+}
+})();
+</script>
+</body>
+</html>
