@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hodhod Partners — Earn 50% on Every Sale</title>
+<meta name="description" content="Join Hodhod Partners: promote Hodhod digital products from your own independent Whop account and earn a 50% commission on every successful sale.">
+<meta property="og:title" content="Hodhod Partners — Earn 50% on Every Sale">
+<meta property="og:description" content="50% commission, an independent account, and freedom to choose your products. No joining fee.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#008060">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pri:#008060;--prih:#006e52;--soft:#e8f3ef;--line:#c3e0d5;--ink:#1a1a1a;--ink2:#3d3d3d;--mut:#616161;--bd:#e1e1e1;--bg:#f6f6f7;--star:#f5a623;--h1:#00382b;--h2:#00694f;--r:16px;--sh:0 14px 30px rgba(26,26,26,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"Inter","Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.75;-webkit-text-size-adjust:100%;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--star);outline-offset:3px}
+.w{width:min(1120px,92%);margin-inline:auto}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.1rem}
+.brand img{height:38px;width:auto;display:block}
+.lg{display:none;width:36px;height:36px;border-radius:10px;background:var(--pri);color:#fff;place-items:center;font-weight:800}
+.brand small{font-family:Inter,sans-serif;font-weight:600;color:var(--mut);font-size:.8rem;letter-spacing:.08em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:0 1.6rem;border-radius:12px;font-weight:800;font-size:1rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--pri);color:#fff;box-shadow:0 10px 24px -10px rgba(0,128,96,.7)}
+.b1:hover{background:var(--prih)}
+.b2{background:#fff;color:var(--pri);border-color:var(--pri)}
+.b2:hover{background:var(--soft)}
+.b3{background:#fff;color:var(--h1)}
+.b3:hover{background:var(--soft)}
+.bg{color:#fff;border-color:rgba(255,255,255,.5)}
+.bg:hover{background:rgba(255,255,255,.12)}
+.hero{position:relative;color:#fff;overflow:hidden;background:radial-gradient(600px 320px at 100% 0%,rgba(110,231,183,.22),transparent 65%),linear-gradient(150deg,var(--h1),var(--h2));padding:4.5rem 0 4rem}
+.hg{display:grid;grid-template-columns:1.25fr .75fr;gap:2.5rem;align-items:center}
+.eye{display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .9rem;border-radius:99px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);font-size:.85rem;font-weight:700;margin-bottom:1.1rem;font-family:Inter,sans-serif;letter-spacing:.08em}
+h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.3;font-weight:800;margin-bottom:1rem}
+h1 em{font-style:normal;color:#ffd479}
+.lead{max-width:560px;font-size:1.12rem;color:rgba(255,255,255,.9);margin-bottom:1.8rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.pts{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:1.6rem;font-weight:700;font-size:.95rem;color:rgba(255,255,255,.92)}
+.pts span::before{content:"✓";margin-inline-end:.4rem;color:#6ee7b7}
+.calc{background:#fff;color:var(--ink);border-radius:22px;padding:1.6rem;box-shadow:0 26px 60px rgba(0,0,0,.28)}
+.calc h2{font-size:1.1rem;font-weight:800;margin-bottom:.9rem}
+.calc label{display:block;font-size:.9rem;font-weight:700;color:var(--ink2);margin:.8rem 0 .3rem}
+.calc select{width:100%;min-height:46px;padding:0 .8rem;border:1.5px solid var(--bd);border-radius:10px;font:inherit;background:#fff}
+.calc input[type=range]{width:100%;accent-color:var(--pri);height:30px;cursor:pointer;direction:ltr}
+.rv{display:flex;justify-content:space-between;font-size:.9rem;color:var(--mut)}
+.big{margin-top:1rem;padding:1rem;border-radius:14px;background:var(--soft);text-align:center}
+.big b{display:block;font-family:Inter,sans-serif;font-size:2.4rem;line-height:1.2;color:var(--pri);direction:ltr}
+.big span{font-size:.85rem;color:var(--mut)}
+.note{margin-top:.7rem;font-size:.78rem;color:var(--mut)}
+section.s{padding:4.2rem 0}
+.alt{background:var(--bg)}
+.hd{text-align:center;max-width:680px;margin:0 auto 2.4rem}
+.kick{display:inline-block;color:var(--pri);font-weight:800;font-size:.85rem;margin-bottom:.3rem}
+h2.t{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:800;line-height:1.35}
+.hd p{color:var(--mut);margin-top:.5rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.c{background:#fff;border:1px solid var(--bd);border-radius:var(--r);padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.c:hover{transform:translateY(-4px);box-shadow:var(--sh);border-color:var(--line)}
+.ic{width:50px;height:50px;border-radius:14px;background:var(--soft);color:var(--pri);display:grid;place-items:center;margin-bottom:.9rem;font-size:1.5rem}
+.c h3{font-size:1.15rem;margin-bottom:.3rem}
+.c p{color:var(--mut);font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.st{position:relative;background:#fff;border:1px solid var(--bd);border-radius:var(--r);padding:1.5rem}
+.st::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--pri);color:#fff;font-weight:800;margin-bottom:.8rem}
+.st h3{font-size:1.08rem;margin-bottom:.3rem}
+.st p{color:var(--mut);font-size:.92rem}
+.hint{margin-top:1.2rem;text-align:center;font-size:.92rem;color:var(--mut)}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem}
+.p{display:flex;flex-direction:column;background:#fff;border:1px solid var(--bd);border-radius:var(--r);overflow:hidden;transition:transform .25s,box-shadow .25s}
+.p:hover{transform:translateY(-4px);box-shadow:var(--sh)}
+.pt{padding:1.2rem 1.3rem;background:linear-gradient(135deg,var(--soft),#fff);border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.tag{font-size:.75rem;font-weight:800;padding:.2rem .65rem;border-radius:99px;background:var(--pri);color:#fff}
+.pr{font-family:Inter,sans-serif;font-weight:800;font-size:1.25rem;direction:ltr}
+.pb{padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.pb h3{font-size:1.05rem;line-height:1.5}
+.ea{font-size:.9rem;color:var(--mut)}
+.ea b{color:var(--pri);font-family:Inter,sans-serif;direction:ltr;display:inline-block}
+.pb .btn{margin-top:auto;min-height:44px;font-size:.92rem}
+.x{text-align:center;margin-top:1.8rem;color:var(--mut)}
+.x a{color:var(--pri);font-weight:800;text-decoration:underline}
+.faq{max-width:820px;margin-inline:auto;display:grid;gap:.8rem}
+details{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:1.05rem 1.3rem;transition:border-color .2s}
+details[open]{border-color:var(--pri)}
+summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--pri);font-size:1.5rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin-top:.7rem;color:var(--ink2);font-size:.97rem}
+.fin{background:linear-gradient(150deg,var(--h1),var(--h2));color:#fff;text-align:center;border-radius:28px;padding:3.2rem 1.5rem}
+.fin h2{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:.6rem}
+.fin p{max-width:560px;margin:0 auto 1.4rem;color:rgba(255,255,255,.9)}
+.fin .cta{justify-content:center}
+.fl{margin-top:1.4rem;font-weight:800;font-family:Inter,sans-serif;letter-spacing:.06em;color:#ffd479}
+footer{border-top:1px solid var(--bd);padding:2rem 0;margin-top:4rem;color:var(--mut);font-size:.9rem}
+.fi{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.fi nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+.fi a:hover{color:var(--pri)}
+.sticky{display:none}
+@media(max-width:900px){
+.hg{grid-template-columns:1fr}
+.cards{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr 1fr}
+.hero{padding:3rem 0 2.6rem}
+}
+@media(max-width:560px){
+.steps{grid-template-columns:1fr}
+.nav .b1{display:none}
+.sticky{display:flex;position:fixed;inset:auto 0 0 0;z-index:60;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--bd);box-shadow:0 -8px 24px rgba(0,0,0,.08)}
+.sticky .btn{width:100%}
+footer{padding-bottom:5rem}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="w nav">
+    <a class="brand" href="#top" aria-label="Hodhod Partners">
+      <img id="logo" alt="Hodhod" src="https://pub-d2160980489f44aebaef77ba2a6b24f9.r2.dev/photo/logo/logo2.png" onerror="this.style.display='none';document.getElementById('lg').style.display='grid'">
+      <span class="lg" id="lg">H</span>
+      <small>HODHOD PARTNERS</small>
+    </a>
+    <a class="btn b1" data-join href="#" target="_blank" rel="noopener">Join now</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="w hg">
+    <div>
+      <span class="eye">HODHOD PARTNERS</span>
+      <h1>Become a partner and start <em>earning!</em></h1>
+      <p class="lead">Turn your online presence into independent income. Pick the digital products that suit your audience, promote them, and earn a 50% commission on every successful sale.</p>
+      <div class="cta">
+        <a class="btn b3" data-join href="#" target="_blank" rel="noopener">Join Hodhod Partners</a>
+        <a class="btn bg" href="#products">Browse products</a>
+      </div>
+      <div class="pts"><span>No joining fee</span><span>Independent account</span><span>No experience needed</span></div>
+    </div>
+    <div class="calc" aria-labelledby="ct">
+      <h2 id="ct">Estimate your earnings</h2>
+      <label for="cp">Product</label>
+      <select id="cp"></select>
+      <label for="cn">Number of sales</label>
+      <input id="cn" type="range" min="1" max="100" value="10">
+      <div class="rv"><span>1</span><span id="cnv">10</span><span>100</span></div>
+      <div class="big"><b id="cout">$0</b><span>Your 50% commission</span></div>
+      <p class="note">Illustrative estimate for one-time products. Real figures appear in your Whop dashboard.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="w">
+    <div class="cards">
+      <div class="c"><div class="ic" aria-hidden="true">%</div><h3>50% commission</h3><p>Earn half the value of every qualifying sale made through your personal link.</p></div>
+      <div class="c"><div class="ic" aria-hidden="true">👤</div><h3>Independent account</h3><p>Your Whop.com account is under your own control. Track your links, activity and earnings from it.</p></div>
+      <div class="c"><div class="ic" aria-hidden="true">✓</div><h3>Freedom to choose</h3><p>Promote one product or several. You never need to create a product or run a store.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="how">
+  <div class="w">
+    <div class="hd"><span class="kick">How it works</span><h2 class="t">Four steps to start promoting</h2></div>
+    <div class="steps">
+      <div class="st"><h3>Pick your product</h3><p>Browse the products on this page and choose what fits your audience.</p></div>
+      <div class="st"><h3>Join through Whop</h3><p>Click “Join Hodhod Partners” and create your Whop.com account with your email.</p></div>
+      <div class="st"><h3>Get your link</h3><p>Open the product page on Whop and copy your own marketing link.</p></div>
+      <div class="st"><h3>Promote and earn</h3><p>Share the link on your accounts and groups, and follow your sales from your dashboard.</p></div>
+    </div>
+    <p class="hint">On mobile: press and hold the link, then drag it to the left until the copy icon appears.</p>
+  </div>
+</section>
+
+<section class="s" id="products">
+  <div class="w">
+    <div class="hd"><span class="kick">Products</span><h2 class="t">Choose what you want to promote</h2><p>Promote as many products as you like. Each one has its own marketing link.</p></div>
+    <div class="prods" id="pg"></div>
+    <p class="x">Looking for Arabic courses? <a id="ox" href="#">Hodhod Partners (Arabic)</a></p>
+  </div>
+</section>
+
+<section class="s alt" id="faq">
+  <div class="w">
+    <div class="hd"><span class="kick">FAQ</span><h2 class="t">Everything to know before you join</h2></div>
+    <div class="faq">
+      <details><summary>What is the Hodhod Partners program?</summary><p>An independent income opportunity that lets you promote the products you choose and earn income from the sales made through you.</p></details>
+      <details><summary>How do I start?</summary><p>Browse the products on this page and choose the one you want to promote. Then click the Join Hodhod Partners link and continue to <span class="ltr">Whop.com</span> to create your account with your email. After signing up, get the marketing link for the product you chose and start promoting it.</p></details>
+      <details><summary>How much is my commission?</summary><p>You earn 50% of the value of every qualifying sale made through your personal link.</p></details>
+      <details><summary>Do I need to pay to join?</summary><p>There is no joining fee, and you do not need to buy the products you want to promote.</p></details>
+      <details><summary>Do I need experience or a website?</summary><p>No. You can start without technical experience or a website. Use social media or any channel that suits you to reach your audience.</p></details>
+      <details><summary>Do I choose the products myself?</summary><p>Yes. You choose what to promote from this page, and you can promote more than one product.</p></details>
+      <details><summary>Do I have my own account?</summary><p>Yes. Your <span class="ltr">Whop.com</span> account is independent and under your personal control. You manage your links and follow your activity from it.</p></details>
+      <details><summary>How do I track sales and commissions?</summary><p>You track clicks, sales and recorded commissions from your own dashboard on Whop.</p></details>
+      <details><summary>How do I get paid?</summary><p>Commissions and withdrawals are managed through your <span class="ltr">Whop.com</span> account, under the platform's policies and procedures, so you never need to ask us for a transfer.</p></details>
+      <details><summary>Is there a partners group?</summary><p>Yes. You can join the Hodhod Partners group on <span class="ltr">Telegram</span> for guidance, updates and help.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="w">
+    <div class="fin">
+      <h2>Start your partnership today!</h2>
+      <p>No need to create a product or run a store. Pick what suits you, get your link, and start promoting.</p>
+      <div class="cta">
+        <a class="btn b3" data-join href="#" target="_blank" rel="noopener">Join Hodhod Partners</a>
+        <a class="btn bg" data-tg href="#" target="_blank" rel="noopener">Partners group on Telegram</a>
+      </div>
+      <p class="fl">50% commission | Independent account | Freedom to choose<br>PARTNER. PROMOTE. EARN.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w fi">
+    <span>© <span id="yr">2026</span> Hodhod Digital</span>
+    <nav><a href="https://digital.hodhod.academy">Store</a><a data-tg href="#" target="_blank" rel="noopener">Telegram</a><a id="em" href="#">Email</a></nav>
+  </div>
+</footer>
+<div class="sticky"><a class="btn b1" data-join href="#" target="_blank" rel="noopener">Join Hodhod Partners</a></div>
+
+<script>
+/* ===== Settings: edit here only ===== */
+var CFG={
+  join:"https://whop.com/hodhod/affiliates/",
+  telegram:"https://t.me/HodhodAcademy",
+  email:"info@hodhod.academy",
+  other:"https://hodhod.academy/partners",   /* Arabic Hodhod Partners page - guessed URL, awaiting the final one */
+  products:[
+    {n:"BillCreep",d:"Windows tool",price:9,url:"https://whop.com/hodhod/billcreep"},
+    {n:"MealCraft: healthy meal planner",d:"Tool",price:10,url:"https://whop.com/hodhod"},
+    {n:"Hodhod AI",d:"Monthly plan",price:13,monthly:true,url:"https://whop.com/hodhod"}
+  ]
+};
+
+(function(){
+  function $(i){return document.getElementById(i)}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function m(v){return "$"+(v%1?v.toFixed(2):v)}
+  [].forEach.call(document.querySelectorAll("[data-join]"),function(a){a.href=CFG.join});
+  [].forEach.call(document.querySelectorAll("[data-tg]"),function(a){a.href=CFG.telegram});
+  $("em").href="mailto:"+CFG.email;
+  $("ox").href=CFG.other;
+  $("yr").textContent=new Date().getFullYear();
+
+  $("pg").innerHTML=CFG.products.map(function(p){
+    var earn=p.monthly?'Commission follows Whop settings':'Your commission per sale: <b>'+m(p.price/2)+'</b>';
+    return '<article class="p"><div class="pt"><span class="tag">'+esc(p.d)+'</span><span class="pr">'+m(p.price)+(p.monthly?' / mo':'')+'</span></div>'+
+      '<div class="pb"><h3>'+esc(p.n)+'</h3><p class="ea">'+earn+'</p>'+
+      '<a class="btn b2" href="'+esc(p.url)+'" target="_blank" rel="noopener">Promote this product</a></div></article>';
+  }).join("");
+
+  var sel=$("cp"),rng=$("cn");
+  CFG.products.forEach(function(p,i){
+    if(p.monthly) return;
+    var o=document.createElement("option");o.value=i;o.textContent=p.n+" — "+m(p.price);sel.appendChild(o);
+  });
+  function calc(){
+    var p=CFG.products[+sel.value],n=+rng.value;
+    $("cnv").textContent=n;
+    $("cout").textContent=m(n*p.price/2);
+  }
+  sel.addEventListener("change",calc);rng.addEventListener("input",calc);calc();
+})();
+</script>
+</body>
+</html>
