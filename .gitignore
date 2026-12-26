@@ -47,3 +47,5 @@ next-env.d.ts
 audit-screenshots/
 
 supabase/.temp/
+
+.open-next/
